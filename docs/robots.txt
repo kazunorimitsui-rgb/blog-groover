@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://blog.groover.com.br/sitemap.xml
