@@ -9,7 +9,7 @@ Cada artigo é um .md com cabeçalho YAML:
   titulo, slug, descricao, assunto, status (rascunho|revisao|publicado; revisao vai ao ar com noindex, fora do sitemap), atualizado (AAAA-MM-DD),
   resposta_curta, capa {arquivo, alt, legenda}, faq [{p, r}], fontes [{titulo, url}]
 """
-import datetime, html, json, pathlib, re, shutil, sys
+import datetime, html, json, pathlib, re, shutil, sys, urllib.parse
 
 import markdown
 import yaml
@@ -20,6 +20,7 @@ LOJA = "https://www.groover.com.br"
 NOME = "Blog da Groover"
 EMPRESA = "Groover Instrumentos Musicais"
 AUTOR = "Kazu"
+WHATSAPP = "5511983210189"
 
 FONTES = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
           '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
@@ -137,6 +138,7 @@ def html_artigo(a, todos):
 {faq_html}
 {rel_html}
 <div class="autor"><div><strong>{AUTOR}</strong> é fundador da Groover. Toda semana, a nossa bancada inspeciona e regula os instrumentos antes do envio; é dessa experiência que vêm os textos deste blog.</div></div>
+<div class="duvida"><h2>Ficou com dúvida?</h2><p>Fale com a gente no WhatsApp. Respondemos quem está escolhendo instrumento, cordas ou acessórios.</p><a class="botao botao-wa" href="https://wa.me/{WHATSAPP}?text={urllib.parse.quote('Olá! Li o artigo "' + a['titulo'] + '" no blog da Groover e tenho uma dúvida: ')}">Chamar no WhatsApp</a></div>
 <div class="loja-cta"><h2>Instrumento pronto para tocar</h2><p>Na Groover, cada violão, guitarra e baixo é inspecionado e regulado antes de sair.</p><a class="botao" href="{LOJA}">Conhecer a loja</a></div>
 {fontes_html}
 </main>"""
