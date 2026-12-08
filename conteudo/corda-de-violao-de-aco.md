@@ -30,9 +30,9 @@ Quem está começando talvez não perceba a diferença. Ela aparece mais com o t
 
 **Exemplos na Groover:**
 
-- Bronze 80/20: [D'Addario 80/20 Bronze](https://www.groover.com.br/p6425722).
+- Bronze 80/20: [D'Addario 80/20 Bronze](https://www.groover.com.br/p6425722), [Elixir 80/20 Bronze 011](https://www.groover.com.br/p5238378).
 - Bronze 85/15: [D'Addario Bronze 85/15](https://www.groover.com.br/p6422077).
-- Fósforo bronze: [D'Addario Phosphor Bronze](https://www.groover.com.br/p3150397), [Tagima Resonance Premium Phosphor Bronze](https://www.groover.com.br/p8830345).
+- Fósforo bronze: [D'Addario Phosphor Bronze](https://www.groover.com.br/p3150397), [Tagima Resonance Premium Phosphor Bronze](https://www.groover.com.br/p8830345), [Elixir Phosphor Bronze 011](https://www.groover.com.br/p5238393).
 
 ## Qual calibre?
 
@@ -63,7 +63,7 @@ Ela compensa principalmente em três casos:
 
 Para quem toca pouco e só tem um violão, a corda comum, trocada quando perder o brilho, costuma bastar.
 
-**Exemplos na Groover:** [Elixir Phosphor Bronze 011](https://www.groover.com.br/p5238393), [D'Addario XS Phosphor Bronze](https://www.groover.com.br/p7702754).
+**Exemplos na Groover:** [Elixir 80/20 Bronze 011](https://www.groover.com.br/p5238378), [Elixir Phosphor Bronze 011](https://www.groover.com.br/p5238393), [D'Addario XS Phosphor Bronze](https://www.groover.com.br/p7702754).
 
 ## Quando trocar?
 
