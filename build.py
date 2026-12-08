@@ -6,7 +6,7 @@ Uso:
   python3 build.py --preview  -> gera preview/ com todos os artigos, inclusive rascunhos (não vai ao ar)
 
 Cada artigo é um .md com cabeçalho YAML:
-  titulo, slug, descricao, assunto, status (rascunho|publicado), atualizado (AAAA-MM-DD),
+  titulo, slug, descricao, assunto, status (rascunho|revisao|publicado; revisao vai ao ar com noindex, fora do sitemap), atualizado (AAAA-MM-DD),
   resposta_curta, capa {arquivo, alt, legenda}, faq [{p, r}], fontes [{titulo, url}]
 """
 import datetime, html, json, pathlib, re, shutil, sys
@@ -57,7 +57,7 @@ def ler_artigos():
     return arts
 
 
-def pagina(titulo, descricao, url, corpo, jsonld=None, imagem=None, tipo="article"):
+def pagina(titulo, descricao, url, corpo, jsonld=None, imagem=None, tipo="article", noindex=False):
     og_img = f"{BASE}/assets/img/{imagem}" if imagem else f"{BASE}/assets/img/logo-groover.png"
     ld = ""
     if jsonld:
@@ -70,6 +70,7 @@ def pagina(titulo, descricao, url, corpo, jsonld=None, imagem=None, tipo="articl
 <title>{e(titulo)}</title>
 <meta name="description" content="{e(descricao)}">
 <link rel="canonical" href="{e(url)}">
+{'<meta name="robots" content="noindex">' if noindex else ''}
 <meta property="og:type" content="{tipo}">
 <meta property="og:title" content="{e(titulo)}">
 <meta property="og:description" content="{e(descricao)}">
@@ -118,7 +119,7 @@ def html_artigo(a, todos):
     fontes = a.get("fontes") or []
     fontes_html = ""
     if fontes:
-        lis = "".join(f'<li><a href="{e(f["url"])}" rel="nofollow">{e(f["titulo"])}</a></li>' for f in fontes)
+        lis = "".join((f'<li><a href="{e(f["url"])}" rel="nofollow">{e(f["titulo"])}</a></li>' if f.get("url") else f'<li>{e(f["titulo"])}</li>') for f in fontes)
         fontes_html = f'<section class="fontes"><h2>Fontes</h2><ul>{lis}</ul></section>'
     rel = [x for x in todos if x["assunto"] == a["assunto"] and x["slug"] != a["slug"]][:6]
     rel_html = ""
@@ -158,7 +159,7 @@ def html_artigo(a, todos):
             {"@type": "Question", "name": q["p"],
              "acceptedAnswer": {"@type": "Answer", "text": q["r"]}} for q in faq]})
     return pagina(f"{a['titulo']} | {NOME}", a["descricao"], url, corpo,
-                  {"@context": "https://schema.org", "@graph": grafo}, capa.get("arquivo"))
+                  {"@context": "https://schema.org", "@graph": grafo}, capa.get("arquivo"), noindex=a["status"] != "publicado")
 
 
 def html_indice(arts):
@@ -189,7 +190,7 @@ def main():
     preview = "--preview" in sys.argv
     destino = RAIZ / ("preview" if preview else "docs")
     todos = ler_artigos()
-    arts = todos if preview else [a for a in todos if a["status"] == "publicado"]
+    arts = todos if preview else [a for a in todos if a["status"] in ("publicado", "revisao")]
 
     # limpa páginas antigas, preserva assets e arquivos de configuração
     if destino.exists():
@@ -206,7 +207,7 @@ def main():
         (d / "index.html").write_text(html_artigo(a, arts), encoding="utf-8")
     (destino / "index.html").write_text(html_indice(arts), encoding="utf-8")
 
-    urls = [BASE + "/"] + [f"{BASE}/{a['slug']}/" for a in arts]
+    urls = [BASE + "/"] + [f"{BASE}/{a['slug']}/" for a in arts if a["status"] == "publicado"]
     mapa = "".join(f"<url><loc>{u}</loc></url>" for u in urls)
     (destino / "sitemap.xml").write_text(
         f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{mapa}</urlset>',
