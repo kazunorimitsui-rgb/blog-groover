@@ -119,7 +119,7 @@ def html_artigo(a, todos):
     fontes = a.get("fontes") or []
     fontes_html = ""
     if fontes:
-        lis = "".join((f'<li><a href="{e(f["url"])}" rel="nofollow">{e(f["titulo"])}</a></li>' if f.get("url") else f'<li>{e(f["titulo"])}</li>') for f in fontes)
+        lis = "".join((f'<li><a href="{e(f["url"])}" target="_blank" rel="noopener nofollow">{e(f["titulo"])}</a></li>' if f.get("url") else f'<li>{e(f["titulo"])}</li>') for f in fontes)
         fontes_html = f'<section class="fontes"><h2>Fontes</h2><ul>{lis}</ul></section>'
     rel = [x for x in todos if x["assunto"] == a["assunto"] and x["slug"] != a["slug"]][:6]
     rel_html = ""
