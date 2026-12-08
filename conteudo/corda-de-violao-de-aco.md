@@ -51,6 +51,11 @@ Muitos violões nacionais de entrada e intermediários já saem de fábrica com 
 
 Cada vez mais gente coloca corda bem leve no violão, 010 e até 009. A gente vê isso na quantidade de cordas que vendemos. Ela é mais confortável, mas tem um custo: com menos tensão, o tampo vibra menos, e o violão perde projeção em relação a uma 011, 012 ou 013. E trocar para um calibre bem menor quase sempre pede uma nova regulagem, com ajuste do tensor.
 
+**Exemplos na Groover:**
+
+- 009: [SG Bronze 85/15 009](https://www.groover.com.br/p9243054), [D'Addario Bronze 85/15 (EZ890, 009)](https://www.groover.com.br/p6422077).
+- 010: [NIG N-500 Bronze 85/15 010](https://www.groover.com.br/p9134226).
+
 ## Corda revestida vale a pena?
 
 Vale para quem toca muito. A corda revestida, como a Elixir ou a D'Addario XS, tem uma película que protege contra suor e oxidação e mantém o timbre por mais tempo. Custa mais que o dobro de uma corda comum.
