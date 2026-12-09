@@ -8,7 +8,7 @@ atualizado: '2026-12-09'
 resposta_curta: Para quem está começando, a ponte fixa é a melhor escolha. Ela afina mais rápido, segura melhor a afinação e a troca de cordas é simples, então você passa mais tempo estudando do que afinando. Alavanca só vale se o seu estilo pede, e a Floyd Rose é para quem usa a alavanca de verdade, como os guitarristas virtuosos.
 faq:
 - p: Guitarra com alavanca desafina?
-  r: Pode desafinar, mas não dá para culpar só a ponte. A qualidade das cordas e das tarraxas, o atrito da corda na pestana e a força com que você usa a alavanca também pesam.
+  r: Pode desafinar, mas não dá para culpar só a ponte. A qualidade das cordas e das tarraxas, a corda mal instalada, o atrito da corda na pestana e a força com que você usa a alavanca também pesam.
 - p: Dá para travar a alavanca?
   r: Dá, mas nós não fazemos isso nem indicamos. Entregamos a guitarra como veio da fábrica, para você poder usar a alavanca se quiser.
 - p: Floyd Rose é boa para iniciante?
@@ -40,7 +40,7 @@ Se você quer tocar no estilo de guitarristas virtuosos que exploram muito a ala
 
 Pode desafinar, mas não dá para generalizar. Depende do modelo e da marca da ponte, e também de como você usa: quem usa a alavanca com força, de forma agressiva, tende a desafinar mais.
 
-E a ponte não é a única responsável. A afinação também depende da qualidade das cordas e das tarraxas. Outras causas comuns são a corda presa no rasgo da pestana, que não volta ao lugar depois da alavanca, e voltas demais da corda no pino da tarraxa, que escorregam.
+E a ponte não é a única responsável. A afinação também depende da qualidade das cordas e das tarraxas. Corda instalada do jeito errado também desafina. Outras causas comuns são a corda presa no rasgo da pestana, que não volta ao lugar depois da alavanca, e voltas demais da corda no pino da tarraxa, que escorregam.
 
 ## Dá para travar a alavanca?
 
