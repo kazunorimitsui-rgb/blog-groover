@@ -58,6 +58,18 @@ def ler_artigos():
     return arts
 
 
+GA_ID = "G-E9ZVEFV2YX"  # mesmo fluxo da loja: blog e loja compartilham o cookie de groover.com.br
+GA = """<script async src="https://www.googletagmanager.com/gtag/js?id=GA_ID"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());gtag('config','GA_ID',{content_group:'blog'});
+document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a');if(!a)return;var h=a.href||'';
+if(h.indexOf('wa.me/')>-1){gtag('event','blog_clique_whatsapp',{artigo:document.title});}
+else if(h.indexOf('groover.com.br')>-1&&h.indexOf('blog.groover.com.br')<0){gtag('event','blog_clique_loja',{artigo:document.title,destino:h});}
+});
+</script>""".replace("GA_ID", GA_ID)
+
+
 def pagina(titulo, descricao, url, corpo, jsonld=None, imagem=None, tipo="article", noindex=False):
     og_img = f"{BASE}/assets/img/{imagem}" if imagem else f"{BASE}/assets/img/logo-groover.png"
     ld = ""
@@ -67,6 +79,7 @@ def pagina(titulo, descricao, url, corpo, jsonld=None, imagem=None, tipo="articl
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
+{GA}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(titulo)}</title>
 <meta name="description" content="{e(descricao)}">
