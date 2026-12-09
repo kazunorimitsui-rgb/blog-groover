@@ -1,15 +1,15 @@
 ---
 titulo: 'Captador de guitarra: single coil, humbucker ou P-90?'
 slug: captador-single-coil-humbucker-p90
-descricao: Single coil soa brilhante e faz zumbido; humbucker é mais encorpado e silencioso; P-90 fica no meio. Veja qual combina com o seu estilo e quando vale trocar o captador.
+descricao: Single coil soa brilhante e capta ruído; humbucker é mais encorpado e silencioso; P-90 fica no meio. Veja qual combina com o seu estilo e quando vale trocar o captador.
 assunto: Guitarra
 status: revisao
 atualizado: '2026-12-09'
-resposta_curta: O single coil tem uma bobina só, soa brilhante e definido e capta um zumbido da rede elétrica. O humbucker tem duas bobinas que cancelam esse zumbido e soa mais encorpado, com mais peso para distorção. O P-90 também é de bobina simples, mais encorpado que o single da Strato. Qual escolher depende do estilo de música que você quer tocar.
+resposta_curta: O single coil tem uma bobina só, soa brilhante e definido e capta um ruído da rede elétrica, o chamado *hum*. O humbucker tem duas bobinas que cancelam esse ruído e soa mais encorpado, com mais peso para distorção. O P-90 também é de bobina simples, mais encorpado que o single da Strato. Qual escolher depende do estilo de música que você quer tocar.
 faq:
 - p: Single coil serve para rock pesado?
-  r: Serve. Muitos guitarristas usam single coil com ganho alto e têm bons resultados. O humbucker só facilita, porque tem mais peso e não zumbe.
-- p: O zumbido do single coil é defeito?
+  r: Serve. Muitos guitarristas usam single coil com ganho alto e têm bons resultados. O humbucker só facilita, porque tem mais peso e quase não tem ruído.
+- p: O ruído do single coil é defeito?
   r: Não. É da natureza do captador de uma bobina só. Com som limpo incomoda pouco; com distorção fica mais evidente. Se incomodar, existem singles sem ruído.
 - p: Vale trocar o captador de uma guitarra barata?
   r: Em geral, não. Depois da troca, o limite passa a ser a própria guitarra. Compensa mais escolher desde o início uma guitarra com braço e ponte bons.
@@ -30,6 +30,8 @@ fontes:
   url: https://en.wikipedia.org/wiki/Seth_Lover
 - titulo: Gilmourish, a Strato vermelha de David Gilmour
   url: https://www.gilmourish.com/?page_id=68
+- titulo: StewMac, potting dos captadores com cera
+  url: https://www.stewmac.com/video-and-ideas/online-resources/learn-about-guitar-pickups-and-electronics-and-wiring/wax-potting-pickups/
 - titulo: StewMac, altura dos captadores
   url: https://www.stewmac.com/video-and-ideas/trade-secrets/how-to-set-the-height-of-your-guitar-pickups-for-optimal-tone/
 - titulo: Fender, especificações de fábrica
@@ -46,21 +48,33 @@ O single coil tem uma bobina só. É o captador da Stratocaster e da Telecaster.
 
 Ele serve para qualquer estilo. É clássico no blues, no funk, no country (com a Telecaster), no pop, na MPB, no reggae, no samba e no surf rock dos anos 50 e 60, quando a Strato de três singles era o que havia. E muitos guitarristas usam single coil com ganho alto, até no metal, com bons resultados.
 
-### E o zumbido?
+### E o ruído?
 
-Por ter uma bobina só, o single coil capta um zumbido da rede elétrica. Com som limpo, ele incomoda pouco. Com distorção, fica mais evidente, e é aí que o humbucker ou um single sem ruído fazem diferença. Quem já está acostumado costuma fechar o volume da guitarra quando não está tocando.
+Por ter uma bobina só, o single coil capta um ruído da rede elétrica, um *humming* grave e constante. Com som limpo, ele incomoda pouco. Com distorção, fica mais evidente, e é aí que o humbucker ou um single sem ruído fazem diferença. Quem já está acostumado costuma fechar o volume da guitarra quando não está tocando.
 
-Hoje existem captadores no formato de single coil com duas bobinas internas que cancelam o zumbido, os chamados *noiseless*.
+Hoje existem captadores no formato de single coil com duas bobinas internas que cancelam o ruído, os chamados *noiseless*.
+
+### A construção também pesa
+
+Não é só o tipo de captador que decide quanto ruído ele gera. A construção e os materiais contam muito: a bobina bem enrolada e imersa em cera (o *potting*), que impede o fio de vibrar e evita a microfonia, aquele apito quando o volume está alto; a blindagem da cavidade dos controles; e o próprio projeto do captador. Dois captadores do mesmo tipo podem ter níveis de ruído bem diferentes.
+
+O Sergio Rosar, fabricante brasileiro de captadores, explicou isso no nosso canal:
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/UaY4XFWPH2E" title="Como escolher captadores para guitarra e baixo, entrevista com Sergio Rosar" loading="lazy" allowfullscreen></iframe></div>
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/fg4sC63mPKg" title="Produção de captadores Sergio Rosar" loading="lazy" allowfullscreen></iframe></div>
+
+Mais vídeos dele no canal: [o captador Noiseless Vintage para Strato](https://www.youtube.com/watch?v=n2yQPEPHN2E), [a linha de humbuckers](https://www.youtube.com/watch?v=qwDT3ihrxMo) e [os singles para Strato](https://www.youtube.com/watch?v=zyPo72TigVQ). E, sobre blindagem, o [Kazu Responde sobre blindagem em humbucker](https://www.youtube.com/watch?v=p2C3DYk6Yyg).
 
 ## Humbucker: peso e silêncio
 
-O humbucker tem duas bobinas ligadas de forma invertida: o zumbido de uma cancela o da outra. O nome vem daí: *hum* é o zumbido, *buck* é anular. Ele foi criado por Seth Lover, na Gibson, em 1955, justamente para acabar com esse ruído, que já aparecia mesmo com som limpo.
+O humbucker tem duas bobinas ligadas de forma invertida: o ruído de uma cancela o da outra. O nome vem daí: *hum* é esse ruído, o *humming*, e *buck* é anular. Ele foi criado por Seth Lover, na Gibson, em 1955, justamente para acabar com esse ruído, que já aparecia mesmo com som limpo.
 
 O som é mais encorpado, com mais graves e menos agudo que o single, e com mais saída de sinal. Por isso facilita a distorção. Para estilos em que se toca mais com distorção do que limpo, como rock, worship e heavy metal, é bom ter pelo menos um humbucker.
 
 ## P-90: o meio do caminho
 
-O P-90 também é um captador de bobina simples, criado pela Gibson nos anos 1940. É mais encorpado que o single da Strato e tem mais agudo que o humbucker. Também faz zumbido.
+O P-90 também é um captador de bobina simples, criado pela Gibson nos anos 1940. É mais encorpado que o single da Strato e tem mais agudo que o humbucker. Também capta ruído, como o single.
 
 É um captador de nicho, para quem procura exatamente esse som. Hoje a Groover não tem guitarras com P-90.
 
@@ -76,6 +90,9 @@ Muita gente acha o timbre do ativo pouco orgânico, mas, dependendo do equipamen
 - **Três singles (SSS):** a Strato clássica.
 - **Humbucker na ponte e dois singles (HSS):** Strato HSS e muitas Ibanez. Hoje é das mais procuradas, pela versatilidade.
 - **Dois humbuckers (HH):** braço e ponte, como na Les Paul.
+
+<div class="par"><figure><img src="/assets/img/formato-tele-tagima-tw55.jpg" alt="Guitarra Tele com dois captadores single coil" loading="lazy"><figcaption>Dois singles (SS): Tagima TW-55.</figcaption></figure><figure><img src="/assets/img/captacao-sss-aria-stg62.jpg" alt="Guitarra Strato com três captadores single coil" loading="lazy"><figcaption>Três singles (SSS): Aria Pro II STG-62.</figcaption></figure></div>
+<div class="par"><figure><img src="/assets/img/captacao-hss-tagima-tg540.jpg" alt="Guitarra Strato com humbucker na ponte e dois singles" loading="lazy"><figcaption>HSS: Tagima TG-540.</figcaption></figure><figure><img src="/assets/img/formato-lespaul-strinberg-lps280.jpg" alt="Guitarra Les Paul com dois humbuckers" loading="lazy"><figcaption>Dois humbuckers (HH): Strinberg LPS280.</figcaption></figure></div>
 
 ### O cuidado com a HSS
 
@@ -104,5 +121,6 @@ Por isso, se a ideia é trocar o captador no futuro, escolha desde o início uma
 - HSS: [Giannini G-101 Strato HSS](https://www.groover.com.br/p9247622) e [Tagima TG-540 HSS](https://www.groover.com.br/p9121557).
 - HH: [Giannini G-102 Strato HH](https://www.groover.com.br/p9247625) e [Tagima TG-515 HH](https://www.groover.com.br/p8961910).
 - Dois singles: [Tagima TW-55 Telecaster](https://www.groover.com.br/p9117233).
+- Três singles: [Aria Pro II STG-62](https://www.groover.com.br/p9149925).
 
 Ainda escolhendo a primeira guitarra? Veja [Guitarra para iniciante: como escolher].
