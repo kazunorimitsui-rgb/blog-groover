@@ -56,7 +56,7 @@ O braço é colado ao corpo, e o som é encorpado, com bastante sustain.
 
 A SG nasceu como uma versão mais fina e leve da Les Paul. O corpo tem cerca de 33 mm de espessura, contra uns 45 mm da Les Paul, e o braço se encontra com o corpo mais para cima, o que facilita alcançar as casas agudas. O som é mais focado e agressivo, com um pouco menos de sustain que a Les Paul.
 
-Sentado, é mais fácil de tocar que a Les Paul. O cuidado é o chamado *neck dive*: por causa do equilíbrio do corpo, o braço tende a descer quando você solta a guitarra na correia, e é preciso segurá-lo. Uma correia larga costuma resolver. É um visual que não agrada a todo mundo, mas tem um público fiel, principalmente no rock e no blues.
+Sentado, é mais fácil de tocar que a Les Paul. O cuidado é o chamado *neck dive*: por causa do equilíbrio do corpo, o braço tende a descer quando você solta a guitarra na correia, e é preciso segurá-lo. Uma correia larga costuma resolver. É um visual que não agrada a todo mundo, mas tem um público fiel, principalmente no rock e no blues. Por ser um formato de menor apelo comercial, nem todas as marcas fabricam: há marcas nacionais conhecidas que hoje não têm nenhum modelo SG.
 
 ## Superstrato
 
