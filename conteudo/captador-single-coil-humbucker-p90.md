@@ -83,6 +83,8 @@ Na HSS, o humbucker da ponte costuma soar mais alto que os singles do meio e do 
 
 ## Altura dos captadores
 
+<figure><img src="/assets/img/diagrama-altura-captador.png" alt="Diagrama com três alturas de captador: longe demais, volume baixo; na medida, volume equilibrado; perto demais, o ímã puxa a corda e o sustain cai" loading="lazy"><figcaption>Longe, o captador perde volume; perto demais, o ímã puxa a corda.</figcaption></figure>
+
 Quanto mais perto das cordas, mais o captador parece ter ganho, porque fica mais perto da vibração. Afastado, o som fica mais limpo e menos embolado. A altura serve principalmente para equilibrar o volume entre ponte, meio e braço, e pode ser ajustada de ouvido, com a guitarra na posição de tocar.
 
 Tem um limite: muito perto, o ímã atrai a corda e freia a vibração: o sustain cai e podem aparecer notas estranhas, principalmente no captador do braço. Os fabricantes dão medidas de fábrica como ponto de partida, não como regra.
