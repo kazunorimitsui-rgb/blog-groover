@@ -1,0 +1,86 @@
+---
+titulo: 'Formatos de guitarra: Strato, Tele, Les Paul, SG e superstrato'
+slug: formatos-de-guitarra
+descricao: O formato da guitarra é questão de gosto e não prende mais a um estilo. Veja o que muda no peso, no conforto, no bend e no sustain entre Strato, Tele, Les Paul, SG e superstrato.
+assunto: Guitarra
+status: revisao
+atualizado: '2026-12-09'
+resposta_curta: O formato da guitarra é, antes de tudo, questão de gosto. Hoje ele não prende mais a um estilo, porque quase todo formato existe com qualquer combinação de captadores. O que muda de um para outro é o peso, o conforto, a ponte e o sustain. Escolha o formato que você tem vontade de pegar para tocar.
+faq:
+- p: Qual o melhor formato de guitarra para iniciante?
+  r: O que você mais gosta de ver. Quem se identifica com o instrumento toca mais e evolui mais. Strato, Tele, Les Paul, SG e superstrato servem para começar.
+- p: Braço colado é melhor que braço parafusado?
+  r: Para quem está começando, não faz diferença. O braço colado tende a dar um pouco mais de sustain, o que pode ser bom ou não, conforme o estilo.
+- p: Dá para tocar metal com uma Telecaster?
+  r: Dá. Existem Teles com dois humbuckers, feitas para isso. Hoje o formato não define mais o estilo.
+- p: A guitarra formato Les Paul é pesada?
+  r: Costuma ser a mais pesada dos formatos comuns, porque tem o corpo mais grosso. Para quem toca muito tempo em pé, vale considerar uma Strato ou uma SG.
+fontes:
+- titulo: Musician's Friend, Strato x Les Paul
+  url: https://www.musiciansfriend.com/thehub/stratocaster-vs-les-paul-which-is-right-for-you
+- titulo: Gibson Gazette, Les Paul x SG
+  url: https://www.gibson.com/blogs/gibson-gazette/gibson-les-paul-vs-gibson-sg-whats-the-difference
+- titulo: Fender, captador da ponte da Strato e da Tele
+  url: https://fender.com/articles/how-to/asked-answered-the-difference-between-strat-and-tele-bridge-pickups
+- titulo: Ibanez, ficha da GRG170DX
+  url: https://www.ibanez.com/na/products/detail/grg170dx_2y_05.html
+---
+
+## O formato é gosto
+
+O primeiro critério é o gosto. Se você não se identifica com o formato da guitarra, dificilmente vai ter prazer em tocar. E esse gosto quase sempre vem de quem nos inspira: um guitarrista que toca de Les Paul, de Strato, de Tele, de Ibanez ou de SG, como o Angus Young, do AC/DC. Se você olha para a guitarra e acha bonita, vai ter vontade de pegar e vai se desenvolver com ela.
+
+Antigamente, cada formato era associado a um estilo. Hoje essa associação é bem mais solta: há Tele com dois humbuckers para rock e heavy metal, Strato com humbucker, e quase todas as combinações de captadores em quase todos os formatos. Veja [Captador de guitarra: single coil, humbucker ou P-90?](/captador-single-coil-humbucker-p90/).
+
+Mesmo assim, cada formato tem suas vantagens e desvantagens.
+
+## Strato
+
+A Strato tem o corpo mais fino e recortado nas bordas, que se encaixa no corpo de quem toca. É uma guitarra equilibrada e confortável, inclusive para tocar sentado.
+
+A maioria das Stratos tem ponte com alavanca (tremolo). No bend, essa ponte cede um pouco junto com a corda.
+
+## Tele
+
+A Telecaster é mais simples: dois captadores e ponte fixa. Na ponte fixa da Tele, o bend é mais firme; na Strato com alavanca, a ponte cede um pouco junto com a corda. Para quem não está acostumado, o bend na Tele pode parecer mais difícil.
+
+O timbre é bem característico. O captador da ponte é maior e fica montado sobre uma placa de metal, o que dá o som brilhante e "estalado" típico da Tele. Ela serve para vários estilos, mas tem fama de ser mais difícil de domar: com menos recursos, quem toca precisa saber o que está fazendo.
+
+## Les Paul
+
+O formato Les Paul tem o corpo mais grosso, com tampo de maple sobre o mogno, e costuma ser o mais pesado dos formatos comuns. Também é o menos confortável para tocar sentado, porque o ponto de apoio fica fora do centro de gravidade da guitarra.
+
+O braço é colado ao corpo, e o som é encorpado, com bastante sustain.
+
+## SG
+
+A SG nasceu como uma versão mais fina e leve da Les Paul. O corpo tem cerca de 33 mm de espessura, contra uns 45 mm da Les Paul, e o braço se encontra com o corpo mais para cima, o que facilita alcançar as casas agudas. O som é mais focado e agressivo, com um pouco menos de sustain que a Les Paul.
+
+Sentado, é mais fácil de tocar que a Les Paul. O cuidado é o chamado *neck dive*: por causa do equilíbrio do corpo, o braço tende a descer quando você solta a guitarra na correia, e é preciso segurá-lo. Uma correia larga costuma resolver. É um visual que não agrada a todo mundo, mas tem um público fiel, principalmente no rock e no blues.
+
+## Superstrato
+
+A superstrato, como as Ibanez da linha RG, é uma Strato com visual mais agressivo e pontiagudo e foco em tocabilidade. O braço é bem fino e a escala é mais reta. Na Ibanez GRG170DX, por exemplo, o braço tem 19,5 mm de espessura na primeira casa e a escala tem raio de 400 mm, com 24 trastes. A escala mais reta permite deixar as cordas mais baixas, o que ajuda quem estuda velocidade.
+
+O braço fino pede outra pegada: em vez de abraçar o braço, você apoia o polegar atrás dele, como no violão clássico.
+
+Serve para iniciante? Serve. As Ibanez de entrada, como as GRG, são bem construídas e servem de quem está começando até níveis mais altos. Hoje a Ibanez também faz modelos de formato mais arredondado, para quem não quer o visual agressivo.
+
+## Braço colado ou parafusado
+
+Para quem está começando, não faz diferença. O braço colado, como no formato Les Paul, tende a dar um pouco mais de sustain. Isso é bom em alguns estilos e nem tanto em outros: no funk e no reggae, por exemplo, o som precisa ser curto e cortado. O que você deve levar em conta é o sustain que quer, não o tipo de braço em si.
+
+## Escala longa ou curta
+
+A escala é a distância entre a pestana e a ponte. A do formato Strato tem 25,5 polegadas; a do formato Les Paul, 24,75. Na escala mais longa, as cordas ficam um pouco mais tensas e parecem mais duras; na mais curta, mais moles. Quem toca Les Paul costuma usar cordas de calibre mais grosso, o que compensa parte dessa diferença.
+
+A distância entre os trastes também muda, mas pouco. Para o iniciante, isso a princípio não atrapalha, e a maioria nem sabe que essa diferença existe. Quem tem mão pequena talvez se beneficie um pouco da escala curta.
+
+## Exemplos na Groover
+
+- Strato: [Giannini G-101 Strato HSS](https://www.groover.com.br/p9247622) e [Tagima TG-540](https://www.groover.com.br/p9121557).
+- Tele: [Tagima TW-55](https://www.groover.com.br/p9117233) e, com dois humbuckers, [Tagima TW-88 HH](https://www.groover.com.br/p8959057).
+- Les Paul: [Tagima Almach](https://www.groover.com.br/p8908644) e [Strinberg LPS280](https://www.groover.com.br/p9166132).
+- Superstrato: [Ibanez GRG170DX](https://www.groover.com.br/p5597939) e [Ibanez GRGR131EX](https://www.groover.com.br/p7499679).
+
+Todas as guitarras que vendemos passam por inspeção e regulagem antes do envio.
