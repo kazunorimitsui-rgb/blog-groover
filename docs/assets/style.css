@@ -60,3 +60,6 @@ blockquote{margin:20px 0;padding:4px 20px;border-left:4px solid var(--azul-claro
 .duvida{margin:40px 0 0;padding:24px;border-radius:12px;background:var(--fundo-suave);border:1px solid var(--azul-palido)}
 .duvida h2{margin-top:0}
 .botao-wa{background:#1f8f4e}.botao-wa:hover{background:#18733e}
+.par{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:28px 0}
+.par figure{margin:0}
+@media (max-width:520px){.par{grid-template-columns:1fr}}

@@ -32,9 +32,13 @@ O primeiro critério é o gosto. Se você não se identifica com o formato da gu
 
 Antigamente, cada formato era associado a um estilo. Hoje essa associação é bem mais solta: há Tele com dois humbuckers para rock e heavy metal, Strato com humbucker, e quase todas as combinações de captadores em quase todos os formatos. Veja [Captador de guitarra: single coil, humbucker ou P-90?](/captador-single-coil-humbucker-p90/).
 
+Cada marca também cria a sua versão em cima do mesmo formato: um recorte diferente, outra combinação de captadores, outra ponte. Nas fotos abaixo, de guitarras que vendemos, dá para ver que não existe um único tipo de Tele ou de Les Paul.
+
 Mesmo assim, cada formato tem suas vantagens e desvantagens.
 
 ## Strato
+
+<figure><img src="/assets/img/formato-strato-giannini-g101.jpg" alt="Guitarra formato Strato Giannini G-101 preta com captação HSS" loading="lazy"><figcaption>Formato Strato: Giannini G-101, com humbucker na ponte e dois singles.</figcaption></figure>
 
 A Strato tem o corpo mais fino e recortado nas bordas, que se encaixa no corpo de quem toca. É uma guitarra equilibrada e confortável, inclusive para tocar sentado.
 
@@ -42,11 +46,15 @@ A maioria das Stratos tem ponte com alavanca (tremolo). No bend, essa ponte cede
 
 ## Tele
 
+<div class="par"><figure><img src="/assets/img/formato-tele-tagima-tw55.jpg" alt="Guitarra formato Tele Tagima TW-55 com dois singles e ponte fixa" loading="lazy"><figcaption>A Tele tradicional: Tagima TW-55, dois singles.</figcaption></figure><figure><img src="/assets/img/formato-tele-hh-tagima-tw88.jpg" alt="Guitarra formato Tele Tagima TW-88 com dois humbuckers" loading="lazy"><figcaption>A mesma silhueta com dois humbuckers: Tagima TW-88.</figcaption></figure></div>
+
 A Telecaster é mais simples: dois captadores e ponte fixa. Na ponte fixa da Tele, o bend é mais firme; na Strato com alavanca, a ponte cede um pouco junto com a corda. Para quem não está acostumado, o bend na Tele pode parecer mais difícil.
 
 O timbre é bem característico. O captador da ponte é maior e fica montado sobre uma placa de metal, o que dá o som brilhante e "estalado" típico da Tele. Ela serve para vários estilos, mas tem fama de ser mais difícil de domar: com menos recursos, quem toca precisa saber o que está fazendo.
 
 ## Les Paul
+
+<div class="par"><figure><img src="/assets/img/formato-lespaul-strinberg-lps280.jpg" alt="Guitarra formato Les Paul Strinberg LPS280 sunburst, desenho tradicional" loading="lazy"><figcaption>Les Paul tradicional: Strinberg LPS280.</figcaption></figure><figure><img src="/assets/img/formato-lespaul-tagima-almach.jpg" alt="Guitarra formato Les Paul Tagima Almach preta fosca, desenho mais agressivo" loading="lazy"><figcaption>Les Paul com desenho próprio: Tagima Almach.</figcaption></figure></div>
 
 O formato Les Paul tem o corpo mais grosso, com tampo de maple sobre o mogno, e costuma ser o mais pesado dos formatos comuns. Também é o menos confortável para tocar sentado, porque o ponto de apoio fica fora do centro de gravidade da guitarra.
 
@@ -54,11 +62,15 @@ O braço é colado ao corpo, e o som é encorpado, com bastante sustain.
 
 ## SG
 
+<figure><img src="/assets/img/formato-sg-vintage-vs6.jpg" alt="Guitarra formato SG Vintage VS6 Cherry Red" loading="lazy"><figcaption>Formato SG: Vintage VS6.</figcaption></figure>
+
 A SG nasceu como uma versão mais fina e leve da Les Paul. O corpo tem cerca de 33 mm de espessura, contra uns 45 mm da Les Paul, e o braço se encontra com o corpo mais para cima, o que facilita alcançar as casas agudas. O som é mais focado e agressivo, com um pouco menos de sustain que a Les Paul.
 
 Sentado, é mais fácil de tocar que a Les Paul. O cuidado é o chamado *neck dive*: por causa do equilíbrio do corpo, o braço tende a descer quando você solta a guitarra na correia, e é preciso segurá-lo. Uma correia larga costuma resolver. É um visual que não agrada a todo mundo, mas tem um público fiel, principalmente no rock e no blues. Por ser um formato de menor apelo comercial, nem todas as marcas fabricam: há marcas nacionais conhecidas que hoje não têm nenhum modelo SG.
 
 ## Superstrato
+
+<figure><img src="/assets/img/formato-superstrato-ibanez-grg170dx.jpg" alt="Guitarra superstrato Ibanez GRG170DX preta" loading="lazy"><figcaption>Superstrato: Ibanez GRG170DX, com braço fino e 24 trastes.</figcaption></figure>
 
 A superstrato, como as Ibanez da linha RG, é uma Strato com visual mais agressivo e pontiagudo e foco em tocabilidade. O braço é bem fino e a escala é mais reta. Na Ibanez GRG170DX, por exemplo, o braço tem 19,5 mm de espessura na primeira casa e a escala tem raio de 400 mm, com 24 trastes. A escala mais reta permite deixar as cordas mais baixas, o que ajuda quem estuda velocidade.
 
@@ -80,7 +92,7 @@ A distância entre os trastes também muda, mas pouco. Para o iniciante, isso a 
 
 - Strato: [Giannini G-101 Strato HSS](https://www.groover.com.br/p9247622) e [Tagima TG-540](https://www.groover.com.br/p9121557).
 - Tele: [Tagima TW-55](https://www.groover.com.br/p9117233) e, com dois humbuckers, [Tagima TW-88 HH](https://www.groover.com.br/p8959057).
-- Les Paul: [Tagima Almach](https://www.groover.com.br/p8908644) e [Strinberg LPS280](https://www.groover.com.br/p9166132).
+- Les Paul: [Tagima Almach](https://www.groover.com.br/p8908649) e [Strinberg LPS280](https://www.groover.com.br/p9166132).
 - SG: [Vintage VS6 Cherry Red](https://www.groover.com.br/p9185453).
 - Superstrato: [Ibanez GRG170DX](https://www.groover.com.br/p5597939) e [Ibanez GRGR131EX](https://www.groover.com.br/p7499679).
 
