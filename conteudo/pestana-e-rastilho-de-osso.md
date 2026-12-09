@@ -4,7 +4,7 @@ slug: pestana-e-rastilho-de-osso
 descricao: Trocar pestana e rastilho de plástico por osso dá mais sustain e timbre mais definido, e dura mais. Veja quando vale a pena e como fazemos na Groover.
 assunto: Violão de nylon
 status: publicado
-atualizado: '2026-12-08'
+atualizado: '2026-12-09'
 resposta_curta: Trocar pestana e rastilho de plástico por osso (ou por um sintético de alta densidade) costuma dar mais sustain e um timbre mais definido, na experiência de luthiers. A diferença é mais clara no rastilho e pode ser sutil, dependendo do violão e de quem ouve. Além disso, o material mais duro gasta menos e mantém a altura das cordas por mais tempo.
 faq:
 - p: O sintético é pior que o osso?
@@ -15,7 +15,17 @@ faq:
   r: Em 1 a 2 dias, em média.
 - p: Posso trocar em qualquer violão?
   r: Em quase todos. Nos eletroacústicos Takamine e Yamaha com captador sob o rastilho, fazemos só a pestana.
-fontes: []
+fontes:
+- titulo: StewMac, osso como material de pestana
+  url: https://www.stewmac.com/video-and-ideas/online-resources/learn-about-guitar-nut-and-saddle-setup-and-repair/the-best-nut-making-material-bone-for-tone/
+- titulo: Bryan Galloup, Premier Guitar (2022), pestana de osso
+  url: https://www.premierguitar.com/pro-advice/acoustic-soundboard/bone-nut-guitar
+- titulo: Frank Ford, frets.com, rastilho de plástico mole
+  url: https://frets.com/FretsPages/Luthier/Technique/Setup/BuzzDiagnosis/SoftSaddle/softsaddle.html
+- titulo: Graph Tech, Tusq comparado a osso, micarta e corian
+  url: https://help-center.graphtech.com/en-US/how-is-tusq-different-from-any-other-material-(bone-micarta-and-corian)-used-in-nuts-and-saddles)-138328
+- titulo: Graph Tech, NuBone
+  url: https://help-center.graphtech.com/en-US/articles/nubone-nuts-and-saddles-38911
 ---
 
 ## O que são pestana e rastilho
