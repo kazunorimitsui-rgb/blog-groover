@@ -81,6 +81,7 @@ A distância entre os trastes também muda, mas pouco. Para o iniciante, isso a 
 - Strato: [Giannini G-101 Strato HSS](https://www.groover.com.br/p9247622) e [Tagima TG-540](https://www.groover.com.br/p9121557).
 - Tele: [Tagima TW-55](https://www.groover.com.br/p9117233) e, com dois humbuckers, [Tagima TW-88 HH](https://www.groover.com.br/p8959057).
 - Les Paul: [Tagima Almach](https://www.groover.com.br/p8908644) e [Strinberg LPS280](https://www.groover.com.br/p9166132).
+- SG: [Vintage VS6 Cherry Red](https://www.groover.com.br/p9185453).
 - Superstrato: [Ibanez GRG170DX](https://www.groover.com.br/p5597939) e [Ibanez GRGR131EX](https://www.groover.com.br/p7499679).
 
 Todas as guitarras que vendemos passam por inspeção e regulagem antes do envio.
