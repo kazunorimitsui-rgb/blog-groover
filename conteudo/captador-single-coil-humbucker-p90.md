@@ -68,7 +68,7 @@ Mais vídeos dele no canal: [o captador Noiseless Vintage para Strato](https://w
 
 ## Humbucker: peso e silêncio
 
-O humbucker tem duas bobinas ligadas de forma invertida: o ruído de uma cancela o da outra. O nome vem daí: *hum* é esse ruído, o *humming*, e *buck* é anular. Ele foi criado por Seth Lover, na Gibson, em 1955, justamente para acabar com esse ruído, que já aparecia mesmo com som limpo.
+O humbucker tem duas bobinas ligadas de forma invertida: o ruído de uma cancela o da outra. O nome vem daí: *hum* é esse ruído, o *humming*, e *buck* é cancelar. Ele foi criado por Seth Lover, na Gibson, em 1955, justamente para acabar com esse ruído, que já aparecia mesmo com som limpo.
 
 O som é mais encorpado, com mais graves e menos agudo que o single, e com mais saída de sinal. Por isso facilita a distorção. Para estilos em que se toca mais com distorção do que limpo, como rock, worship e heavy metal, é bom ter pelo menos um humbucker.
 
