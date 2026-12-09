@@ -3,7 +3,7 @@ titulo: O violão "abre" com o tempo?
 slug: o-violao-abre-com-o-tempo
 descricao: A madeira muda ao longo de décadas, mas o violão "abrir" em semanas não foi comprovado em testes cegos. Veja o que a ciência diz e o que vemos na bancada.
 assunto: Violão de nylon
-status: revisao
+status: publicado
 atualizado: '2026-12-08'
 resposta_curta: A madeira muda, sim, mas ao longo de décadas, e a ciência confirma isso. Já o violão "abrir" em semanas, de tanto tocar ou com aparelhos que vibram as cordas, não foi comprovado em testes cegos, embora muitos músicos e a nossa bancada percebam diferença. O que melhora o som de imediato é corda boa, regulagem bem feita e umidade controlada.
 faq:

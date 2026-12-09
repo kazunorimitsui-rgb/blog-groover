@@ -3,7 +3,7 @@ titulo: 'Leque em X: por que o violão de aço é construído diferente'
 slug: leque-em-x
 descricao: O violão de aço usa um leque em X por dentro do tampo para aguentar a tensão das cordas. Veja por que o nylon usa outro desenho de leque e quando o tampo curvo é normal.
 assunto: Violão de aço
-status: revisao
+status: publicado
 atualizado: '2026-12-08'
 resposta_curta: O violão de aço tem, por dentro do tampo, duas barras de madeira cruzadas em forma de X, o chamado leque em X (ou barramento em X, do inglês X-bracing). Elas seguram a tensão das cordas de aço, quase o dobro da do nylon, sem deixar o tampo pesado. O violão de nylon usa outro desenho, em leque, porque a tensão é menor.
 faq:

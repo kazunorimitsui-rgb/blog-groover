@@ -3,7 +3,7 @@ titulo: 'Corda de violão de aço: material, calibre e troca'
 slug: corda-de-violao-de-aco
 descricao: Bronze ou fósforo bronze, calibre 010 a 013, corda revestida e como trocar sem erro. Guia da Groover para escolher a corda do violão de aço.
 assunto: Violão de aço
-status: revisao
+status: publicado
 atualizado: '2026-12-08'
 resposta_curta: Não existe corda melhor, existe a corda que dá o equilíbrio que você quer. A de bronze 80/20 ou 85/15 soa mais brilhante; a de fósforo bronze, mais quente e com mais médio. Para quem está começando, calibre 011. Para quem toca muito ou tem vários violões, a corda revestida compensa.
 faq:

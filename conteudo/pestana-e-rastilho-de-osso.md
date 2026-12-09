@@ -3,7 +3,7 @@ titulo: 'Pestana e rastilho de osso: o que muda'
 slug: pestana-e-rastilho-de-osso
 descricao: Trocar pestana e rastilho de plástico por osso dá mais sustain e timbre mais definido, e dura mais. Veja quando vale a pena e como fazemos na Groover.
 assunto: Violão de nylon
-status: revisao
+status: publicado
 atualizado: '2026-12-08'
 resposta_curta: Trocar pestana e rastilho de plástico por osso (ou por um sintético de alta densidade) costuma dar mais sustain e um timbre mais definido, na experiência de luthiers. A diferença é mais clara no rastilho e pode ser sutil, dependendo do violão e de quem ouve. Além disso, o material mais duro gasta menos e mantém a altura das cordas por mais tempo.
 faq:

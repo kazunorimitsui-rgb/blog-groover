@@ -3,7 +3,7 @@ titulo: 'Tampo de spruce ou cedro: qual a diferença e qual escolher?'
 slug: tampo-de-spruce-ou-cedro
 descricao: 'Spruce soa mais brilhante e definido; cedro, mais quente e aveludado. Nenhum é melhor: é escolha de timbre. Veja a diferença e como escolher.'
 assunto: Violão de nylon
-status: revisao
+status: publicado
 atualizado: '2026-12-08'
 resposta_curta: 'O tampo de spruce tem som mais brilhante e definido; o de cedro canadense (red cedar) tem som mais quente e aveludado. Nenhum é melhor: é escolha de timbre, não de nível. O cedro é mais mole e marca com mais facilidade.'
 faq:
