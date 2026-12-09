@@ -44,6 +44,8 @@ O captador é um ímã envolvido por uma bobina de fio. Quando a corda de aço v
 
 ## Single coil: brilho e definição
 
+<figure><img src="/assets/img/captador-single-malagoli.jpg" alt="Captador single coil para Strato, branco, com seis polos" loading="lazy"><figcaption>Single coil para Strato. Foto: Malagoli Captadores.</figcaption></figure>
+
 O single coil tem uma bobina só. É o captador da Stratocaster e da Telecaster. O som é brilhante, definido, com bastante agudo.
 
 Ele serve para qualquer estilo. É clássico no blues, no funk, no country (com a Telecaster), no pop, na MPB, no reggae, no samba e no surf rock dos anos 50 e 60, quando a Strato de três singles era o que havia. E muitos guitarristas usam single coil com ganho alto, até no metal, com bons resultados.
@@ -68,11 +70,15 @@ Mais vídeos dele no canal: [o captador Noiseless Vintage para Strato](https://w
 
 ## Humbucker: peso e silêncio
 
+<figure><img src="/assets/img/captador-humbucker-sergio-rosar.jpg" alt="Par de captadores humbucker Sergio Rosar nas caixas" loading="lazy"><figcaption>Humbuckers: duas bobinas lado a lado. Foto: Sergio Rosar Captadores.</figcaption></figure>
+
 O humbucker tem duas bobinas ligadas de forma invertida: o ruído de uma cancela o da outra. O nome vem daí: *hum* é esse ruído, o *humming*, e *buck* é cancelar. Ele foi criado por Seth Lover, na Gibson, em 1955, justamente para acabar com esse ruído, que já aparecia mesmo com som limpo.
 
 O som é mais encorpado, com mais graves e menos agudo que o single, e com mais saída de sinal. Por isso facilita a distorção. Para estilos em que se toca mais com distorção do que limpo, como rock, worship e heavy metal, é bom ter pelo menos um humbucker.
 
 ## P-90: o meio do caminho
+
+<figure><img src="/assets/img/captador-p90-seymour-duncan.jpg" alt="Captador P-90 soapbar preto Seymour Duncan" loading="lazy"><figcaption>P-90 no formato soapbar. Foto: Seymour Duncan, via StewMac.</figcaption></figure>
 
 O P-90 também é um captador de bobina simples, criado pela Gibson nos anos 1940. É mais encorpado que o single da Strato e tem mais agudo que o humbucker. Também capta ruído, como o single.
 
