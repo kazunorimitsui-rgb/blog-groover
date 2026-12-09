@@ -28,6 +28,8 @@ fontes:
   url: https://en.wikipedia.org/wiki/Humbucker
 - titulo: Wikipedia, Seth Lover
   url: https://en.wikipedia.org/wiki/Seth_Lover
+- titulo: Gilmourish, a Strato vermelha de David Gilmour
+  url: https://www.gilmourish.com/?page_id=68
 - titulo: StewMac, altura dos captadores
   url: https://www.stewmac.com/video-and-ideas/trade-secrets/how-to-set-the-height-of-your-guitar-pickups-for-optimal-tone/
 - titulo: Fender, especificações de fábrica
@@ -65,6 +67,8 @@ O P-90 também é um captador de bobina simples, criado pela Gibson nos anos 194
 ## Captador ativo
 
 Os captadores ativos usam bateria e um pequeno circuito interno. Quase não fazem ruído, têm mais saída de sinal e um som mais "hi-fi". Ficaram populares nos anos 80, principalmente no metal. A troca da bateria vira parte da rotina.
+
+Muita gente acha o timbre do ativo pouco orgânico, mas, dependendo do equipamento e da situação, ele ajuda. David Gilmour, do Pink Floyd, colocou captadores ativos EMG na sua Strato vermelha a partir de 1985. Os palcos da banda tinham cada vez mais equipamento de luz, e os singles passivos captavam esse ruído. Hoje vários fabricantes fazem captadores ativos, como a EMG e a Fishman.
 
 ## As combinações mais comuns
 
