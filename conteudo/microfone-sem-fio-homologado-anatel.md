@@ -45,4 +45,4 @@ Com a TV digital e o 4G, parte da faixa de frequência usada por microfones sem 
 
 ## Na Groover
 
-[Pendência: confirmar o número de homologação Anatel dos kits Dylan DC-2000, DC-3000 e TM-2 antes de citar aqui.] Veja [Microfone sem fio: 2,4 GHz, UHF ou VHF?](/microfone-sem-fio-2-4-ghz-ou-uhf/) e [Microfone para karaokê, igreja e eventos](/microfone-para-karaoke-igreja-e-eventos/).
+Os microfones sem fio Dylan que vendemos têm certificado da Anatel, segundo a ficha do fabricante: os kits [DC-2000](https://www.groover.com.br/p9216265) e [DC-3000](https://www.groover.com.br/p9216264), certificado 00465-26-05318, e a lapela [TM-2](https://www.groover.com.br/p9196411), certificado 00827-26-18639. Veja [Microfone sem fio: 2,4 GHz, UHF ou VHF?](/microfone-sem-fio-2-4-ghz-ou-uhf/) e [Microfone para karaokê, igreja e eventos](/microfone-para-karaoke-igreja-e-eventos/).
