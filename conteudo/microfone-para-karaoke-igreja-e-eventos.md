@@ -46,6 +46,10 @@ Microfonia é o apito que aparece quando o microfone capta o som da própria cai
 
 Os sistemas de 2,4 GHz usam a mesma faixa do Wi-Fi e do Bluetooth e funcionam melhor com o microfone à vista do receptor. Evite deixar o roteador colado no receptor e, se possível, não tenha paredes entre você e ele. Veja [Microfone sem fio: 2,4 GHz, UHF ou VHF?](/microfone-sem-fio-2-4-ghz-ou-uhf/).
 
+## Tem atraso?
+
+No vídeo de teste dos kits Dylan, medimos o atraso entre a palma perto do microfone e o som saindo da caixa: cerca de 22 milissegundos. Para falar e para cantar em karaokê, é pouco.
+
 ## Exemplos na Groover
 
 - [Dylan DC-2000](https://www.groover.com.br/p9216265): kit com dois microfones, bateria recarregável (até 38 horas, segundo a Dylan; carga de cerca de 4 horas pela USB-C). Bom para casa, karaokê, festa e live.
