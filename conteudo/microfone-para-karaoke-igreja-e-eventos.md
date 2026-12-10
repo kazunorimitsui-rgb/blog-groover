@@ -44,7 +44,7 @@ Microfonia é o apito que aparece quando o microfone capta o som da própria cai
 
 ## Alcance e interferência
 
-Os sistemas de 2,4 GHz usam a mesma faixa do Wi-Fi e do Bluetooth e funcionam melhor com o microfone à vista do receptor. Evite deixar o roteador colado no receptor e, se possível, não tenha paredes entre você e ele. Veja [Microfone sem fio: 2,4 GHz, UHF ou VHF?](/microfone-sem-fio-2-4-ghz-ou-uhf/).
+Os sistemas de 2,4 GHz usam a mesma faixa do Wi-Fi e do Bluetooth e funcionam melhor com o microfone à vista do receptor. Evite deixar o roteador colado no receptor e, se possível, não tenha paredes entre você e ele. No nosso teste com os microfones de mão dos kits Dylan, o sinal funcionou a cerca de 10 metros com uma parede no caminho. A Dylan fala em até 30 metros em condições ideais; não tínhamos espaço livre para medir essa distância. Veja [Microfone sem fio: 2,4 GHz, UHF ou VHF?](/microfone-sem-fio-2-4-ghz-ou-uhf/).
 
 ## Tem atraso?
 
