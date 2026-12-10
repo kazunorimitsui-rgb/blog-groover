@@ -26,9 +26,9 @@ fontes:
 - **Tremolo (alavanca comum):** a ponte é presa ao corpo e segurada por molas, e se inclina quando você usa a alavanca, mudando a afinação das cordas. É a da Strato. Existem dois jeitos de prender a ponte: com seis parafusos na frente, como na Strato tradicional, ou com dois pivôs, um em cada lado.
 - **Floyd Rose:** um tremolo de trava dupla. As cordas ficam presas na pestana e na própria ponte, e a afinação fina é feita por microafinadores na ponte. A ponte flutua, equilibrada pela tensão das cordas e das molas. Foi criada por Floyd D. Rose no fim dos anos 1970.
 
-<figure><img src="/assets/img/ponte-fixa-tagima-tw55.jpg" alt="Close da ponte fixa da guitarra Tagima TW-55 Telecaster, com seis carrinhos sobre a placa" loading="lazy"><figcaption>Ponte fixa: Tagima TW-55, formato Telecaster.</figcaption></figure>
+<div class="par"><figure><img src="/assets/img/ponte-fixa-strinberg-shs300.jpg" alt="Close da ponte fixa com cordal separado da guitarra semiacústica Strinberg SHS300" loading="lazy"><figcaption>Ponte fixa com cordal: Strinberg SHS300.</figcaption></figure><figure><img src="/assets/img/ponte-fixa-ibanez-grgr131ex.jpg" alt="Close da ponte fixa preta da guitarra Ibanez GRGR131EX" loading="lazy"><figcaption>Ponte fixa: Ibanez GRGR131EX.</figcaption></figure></div>
 
-<div class="par"><figure><img src="/assets/img/ponte-tremolo-giannini-g101.jpg" alt="Close da ponte tremolo da guitarra Giannini G-101 formato Strato" loading="lazy"><figcaption>Tremolo da Strato: Giannini G-101.</figcaption></figure><figure><img src="/assets/img/ponte-tremolo-2-pivos-ibanez-grg170dx.jpg" alt="Close da ponte tremolo de dois pivôs da guitarra Ibanez GRG170DX" loading="lazy"><figcaption>Tremolo de dois pivôs: Ibanez GRG170DX.</figcaption></figure></div>
+<div class="par"><figure><img src="/assets/img/ponte-tremolo-giannini-g102.jpg" alt="Close da ponte tremolo da guitarra Giannini G-102 formato Strato" loading="lazy"><figcaption>Tremolo da Strato: Giannini G-102.</figcaption></figure><figure><img src="/assets/img/ponte-tremolo-2-pivos-tagima-ja3.jpg" alt="Close da ponte tremolo de dois pivôs da guitarra Tagima Juninho Afram JA-3" loading="lazy"><figcaption>Tremolo de dois pivôs: Tagima JA-3 Juninho Afram.</figcaption></figure></div>
 
 ## Para quem está começando: ponte fixa
 
@@ -52,8 +52,8 @@ Dá: há quem aperte as molas ou coloque um bloco de madeira atrás da ponte par
 
 ## Exemplos na Groover
 
-- Ponte fixa: [Tagima TW-55 Telecaster](https://www.groover.com.br/p9117233), [Tagima TW-88 HH](https://www.groover.com.br/p8959057), [Strinberg LPS280](https://www.groover.com.br/p9166132) e [Vintage SG VS6](https://www.groover.com.br/p9185453).
-- Tremolo: [Giannini G-101 Strato HSS](https://www.groover.com.br/p9247622) e [Tagima TG-540](https://www.groover.com.br/p9121557).
-- Tremolo de dois pivôs: [Ibanez GRG170DX](https://www.groover.com.br/p5597939).
+- Ponte fixa: [Strinberg SHS300 semiacústica](https://www.groover.com.br/p8187458) e [Ibanez GRGR131EX](https://www.groover.com.br/p7499679).
+- Tremolo: [Giannini G-102 Strato HH](https://www.groover.com.br/p9247625).
+- Tremolo de dois pivôs: [Tagima JA-3 Juninho Afram](https://www.groover.com.br/p5115815).
 
 Veja também [Formatos de guitarra](/formatos-de-guitarra/) e [Captador de guitarra](/captador-single-coil-humbucker-p90/).
