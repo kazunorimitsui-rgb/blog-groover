@@ -38,6 +38,8 @@ O calibre que vem de fábrica depende da marca, do modelo e do nível da guitarr
 
 A **011** aparece quando a pessoa quer afinar a guitarra mais baixo. Com a afinação mais grave, a corda perde tensão; a mais grossa compensa e não fica "mole". Já recebemos vários pedidos de clientes para trocar as cordas por 011, tanto para o *drop D* (só a sexta corda em Ré) quanto para a afinação toda um tom abaixo. Às vezes é um iniciante que já quer tocar nessa afinação: dá um pouco mais de trabalho para aprender, mas é possível.
 
+Alguns músicos mais experientes também usam 011 na afinação normal, mas isso não é tão comum.
+
 ## Trocar o calibre mexe na regulagem
 
 Mexe. Na Groover, regulamos cada guitarra com o calibre que veio de fábrica. Se você trocar para outro calibre, ou até para outra marca, já que as marcas têm pequenas diferenças de tensão, o braço pode precisar de ajuste, principalmente no tensor, e às vezes na altura das cordas. Nas guitarras com alavanca flutuante, como a Floyd Rose, as molas também precisam ser reequilibradas. Veja [Ponte de guitarra: fixa, tremolo ou Floyd Rose?](/ponte-fixa-tremolo-floyd-rose/).
