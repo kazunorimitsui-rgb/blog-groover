@@ -3,7 +3,7 @@ titulo: 'Ponte de guitarra: fixa, tremolo ou Floyd Rose?'
 slug: ponte-fixa-tremolo-floyd-rose
 descricao: Para quem está começando, a ponte fixa é a escolha mais simples. Veja quando vale ter alavanca, o que faz a guitarra desafinar e por que a Floyd Rose dá mais trabalho.
 assunto: Guitarra
-status: revisao
+status: publicado
 atualizado: '2026-12-10'
 resposta_curta: Para quem está começando, a ponte fixa é a melhor escolha. Ela afina mais rápido, segura melhor a afinação e a troca de cordas é simples, então você passa mais tempo estudando do que afinando. Alavanca só vale se o seu estilo pede, e a Floyd Rose é para quem usa a alavanca de verdade, como os guitarristas virtuosos.
 faq:

@@ -3,7 +3,7 @@ titulo: 'Corda de guitarra: 09 ou 010?'
 slug: corda-de-guitarra-09-ou-010
 descricao: Para começar, a corda 09 é a mais indicada. Veja quando usar 010 ou 011, por que trocar o calibre mexe na regulagem, quando vale a corda revestida e de quanto em quanto tempo trocar.
 assunto: Guitarra
-status: revisao
+status: publicado
 atualizado: '2026-12-09'
 resposta_curta: Para quem está começando, a corda 09 é a mais indicada, porque é mais macia e facilita a mão esquerda. A 010 tem um pouco mais de corpo e tensão, e a 011 serve para quem afina a guitarra mais baixo. Trocar o calibre pode pedir ajuste na regulagem, principalmente no tensor.
 faq:

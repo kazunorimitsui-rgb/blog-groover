@@ -144,7 +144,7 @@ def html_artigo(a, todos):
     corpo = f"""<main>
 <div class="trilha"><a href="/">Blog</a> › {e(a['assunto'])}</div>
 <h1>{e(a['titulo'])}</h1>
-<div class="meta">Por {AUTOR}, da Groover · Atualizado em {data_br(a['atualizado'])}</div>
+<div class="meta">Por {AUTOR}, da Groover · Atualizado em {data_br(a['atualizado'])}{' <span class="rev">· em revisão</span>' if a['status'] != 'publicado' else ''}</div>
 {capa_html}
 {resposta}
 <article>{corpo_html}</article>
@@ -184,7 +184,7 @@ def html_indice(arts):
             por.setdefault(a["assunto"], []).append(a)
         blocos = ""
         for assunto, lista in por.items():
-            lis = "".join(f'<li><a href="/{a["slug"]}/">{e(a["titulo"])}</a><p>{e(a["descricao"])}</p></li>'
+            lis = "".join(f'<li><a href="/{a["slug"]}/">{e(a["titulo"])}</a>{'<span class="rev"> em revisão</span>' if a["status"] != "publicado" else ""}<p>{e(a["descricao"])}</p></li>'
                           for a in lista)
             blocos += f'<h2 class="assunto">{e(assunto)}</h2><ul class="lista">{lis}</ul>'
     else:

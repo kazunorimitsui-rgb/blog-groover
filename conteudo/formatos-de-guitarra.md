@@ -3,7 +3,7 @@ titulo: 'Formatos de guitarra: Strato, Tele, Les Paul, SG e superstrato'
 slug: formatos-de-guitarra
 descricao: O formato da guitarra é questão de gosto e não prende mais a um estilo. Veja o que muda no peso, no conforto, no bend e no sustain entre Strato, Tele, Les Paul, SG e superstrato.
 assunto: Guitarra
-status: revisao
+status: publicado
 atualizado: '2026-12-09'
 resposta_curta: O formato da guitarra é, antes de tudo, questão de gosto. Hoje ele não prende mais a um estilo, porque quase todo formato existe com qualquer combinação de captadores. O que muda de um para outro é o peso, o conforto, a ponte e o sustain. Escolha o formato que você tem vontade de pegar para tocar.
 faq:
