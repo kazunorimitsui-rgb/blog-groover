@@ -26,7 +26,7 @@ fontes:
 - **Tremolo (alavanca comum):** a ponte é presa ao corpo e segurada por molas, e se inclina quando você usa a alavanca, mudando a afinação das cordas. É a da Strato. Existem dois jeitos de prender a ponte: com seis parafusos na frente, como na Strato tradicional, ou com dois pivôs, um em cada lado.
 - **Floyd Rose:** um tremolo de trava dupla. As cordas ficam presas na pestana e na própria ponte, e a afinação fina é feita por microafinadores na ponte. A ponte flutua, equilibrada pela tensão das cordas e das molas. Foi criada por Floyd D. Rose no fim dos anos 1970.
 
-<div class="par"><figure><img src="/assets/img/ponte-fixa-strinberg-shs300.jpg" alt="Close da ponte fixa com cordal separado da guitarra semiacústica Strinberg SHS300" loading="lazy"><figcaption>Ponte fixa com cordal: Strinberg SHS300.</figcaption></figure><figure><img src="/assets/img/ponte-fixa-ibanez-grgr131ex.jpg" alt="Close da ponte fixa preta da guitarra Ibanez GRGR131EX" loading="lazy"><figcaption>Ponte fixa: Ibanez GRGR131EX.</figcaption></figure></div>
+<figure><img src="/assets/img/ponte-fixa-ibanez-grgr131ex.jpg" alt="Close da ponte fixa preta da guitarra Ibanez GRGR131EX" loading="lazy"><figcaption>Ponte fixa: Ibanez GRGR131EX.</figcaption></figure>
 
 <div class="par"><figure><img src="/assets/img/ponte-tremolo-giannini-g102.jpg" alt="Close da ponte tremolo da guitarra Giannini G-102 formato Strato" loading="lazy"><figcaption>Tremolo da Strato: Giannini G-102.</figcaption></figure><figure><img src="/assets/img/ponte-tremolo-2-pivos-tagima-ja3.jpg" alt="Close da ponte tremolo de dois pivôs da guitarra Tagima Juninho Afram JA-3" loading="lazy"><figcaption>Tremolo de dois pivôs: Tagima JA-3 Juninho Afram.</figcaption></figure></div>
 
@@ -52,7 +52,7 @@ Dá: há quem aperte as molas ou coloque um bloco de madeira atrás da ponte par
 
 ## Exemplos na Groover
 
-- Ponte fixa: [Strinberg SHS300 semiacústica](https://www.groover.com.br/p8187458) e [Ibanez GRGR131EX](https://www.groover.com.br/p7499679).
+- Ponte fixa: [Ibanez GRGR131EX](https://www.groover.com.br/p7499679).
 - Tremolo: [Giannini G-102 Strato HH](https://www.groover.com.br/p9247625).
 - Tremolo de dois pivôs: [Tagima JA-3 Juninho Afram](https://www.groover.com.br/p5115815).
 

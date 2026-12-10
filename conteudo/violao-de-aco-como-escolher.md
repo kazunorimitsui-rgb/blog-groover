@@ -63,7 +63,7 @@ Se puder, maciço. O tampo maciço vibra mais livre e dá mais definição e res
 
 Não. O sapele é um parente africano do mogno, da mesma família. É um pouco mais denso que o mogno, tem fibra entrelaçada, que dá aquele desenho listrado, e soa parecido com o mogno, um pouco mais brilhante. É outro caráter, não uma madeira inferior.
 
-Exemplos na Groover: [Tagima New England Gran Reserva](https://www.groover.com.br/p9096808) e [Strinberg Forest FS4D MGS](https://www.groover.com.br/p9119609), ambos com tampo de sapele laminado. Atenção: "Dark Mahogany" e "Mahogany Satin" nos nomes são a cor, não a madeira do tampo.
+Exemplos na Groover: [Tagima New England Gran Reserva](https://www.groover.com.br/p9096808), com tampo de sapele laminado, e [Tagima Utah Gran Reserva Parlor](https://www.groover.com.br/p9118300), todo em sapele. Atenção: "Dark Mahogany" e "Mahogany Satin" nos nomes são a cor, não a madeira do tampo.
 
 E vale lembrar: num teste cego com 52 violonistas, trocar só a madeira do fundo e das laterais quase não fez diferença no som. O tampo pesa muito mais.
 

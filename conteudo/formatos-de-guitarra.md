@@ -54,7 +54,7 @@ O timbre é bem característico. O captador da ponte é maior e fica montado sob
 
 ## Les Paul
 
-<div class="par"><figure><img src="/assets/img/formato-lespaul-strinberg-lps280.jpg" alt="Guitarra formato Les Paul Strinberg LPS280 sunburst, desenho tradicional" loading="lazy"><figcaption>Les Paul tradicional: Strinberg LPS280.</figcaption></figure><figure><img src="/assets/img/formato-lespaul-tagima-almach.jpg" alt="Guitarra formato Les Paul Tagima Almach preta fosca, desenho mais agressivo" loading="lazy"><figcaption>Les Paul com desenho próprio: Tagima Almach.</figcaption></figure></div>
+<figure><img src="/assets/img/formato-lespaul-tagima-almach.jpg" alt="Guitarra formato Les Paul Tagima Almach preta fosca, desenho mais agressivo" loading="lazy"><figcaption>Les Paul com desenho próprio: Tagima Almach.</figcaption></figure>
 
 O formato Les Paul tem o corpo mais grosso, com tampo de maple sobre o mogno, e costuma ser o mais pesado dos formatos comuns. Também é o menos confortável para tocar sentado, porque o ponto de apoio fica fora do centro de gravidade da guitarra.
 
@@ -92,7 +92,7 @@ A distância entre os trastes também muda, mas pouco. Para o iniciante, isso a 
 
 - Strato: [Giannini G-101 Strato HSS](https://www.groover.com.br/p9247622) e [Tagima TG-540](https://www.groover.com.br/p9121557).
 - Tele: [Tagima TW-55](https://www.groover.com.br/p9117233) e, com dois humbuckers, [Tagima TW-88 HH](https://www.groover.com.br/p8959057).
-- Les Paul: [Tagima Almach](https://www.groover.com.br/p8908649) e [Strinberg LPS280](https://www.groover.com.br/p9166132).
+- Les Paul: [Tagima Almach](https://www.groover.com.br/p8908650) e [Tagima Sixmart Single Cut](https://www.groover.com.br/p8841197).
 - SG: [Vintage VS6 Cherry Red](https://www.groover.com.br/p9185453).
 - Superstrato: [Ibanez GRG170DX](https://www.groover.com.br/p5597939) e [Ibanez GRGR131EX](https://www.groover.com.br/p7499679).
 
