@@ -27,7 +27,7 @@ fontes:
 O sistema digital de 2,4 GHz é o que mais aparece nos kits para uso doméstico, karaokê, aula, palestra e pequenos eventos. As vantagens:
 
 - **Funciona em qualquer país**, segundo a Shure, porque a faixa é liberada no mundo todo.
-- **Liga e funciona.** Nos kits mais comuns, o receptor tem plugue P10 e vai direto na caixa de som.
+- **Liga e funciona.** Nos kits mais comuns, o receptor tem plugue P10 e vai direto na entrada de microfone da caixa de som. Caixa só com Bluetooth não serve.
 - **Digital**, com atraso muito pequeno. Nos bons sistemas digitais, a Shure fala em menos de 5 milissegundos, imperceptível para a maioria das pessoas.
 
 O cuidado: 2,4 GHz é a mesma faixa do Wi-Fi e do Bluetooth. O sistema precisa trocar de frequência sozinho para fugir da interferência. E como a onda é curta, ele funciona melhor com o microfone à vista do receptor, sem parede ou muita gente no meio.
@@ -54,5 +54,5 @@ Microfone sem fio é equipamento de radiofrequência e precisa de homologação 
 ## Exemplos na Groover
 
 - [Dylan DC-2000](https://www.groover.com.br/p9216265): kit com dois microfones sem fio de 2,4 GHz, bateria recarregável, supercardioide, receptor com plugue P10 e case. Segundo a Dylan, alcance de até 30 metros em condições ideais.
-- [Dylan DC-3000](https://www.groover.com.br/p9216264): o mesmo conceito, com pilhas AA, para quem não quer ficar sem microfone no meio do evento.
+- [Dylan DC-3000](https://www.groover.com.br/p9216264): o mesmo conceito, com duas pilhas AA por microfone (até 25 horas, segundo a Dylan), para quem não quer ficar sem microfone no meio do evento.
 - [Dylan TM-2](https://www.groover.com.br/p9196411): lapela sem fio duplo para celular e câmera, com USB-C e Lightning.
