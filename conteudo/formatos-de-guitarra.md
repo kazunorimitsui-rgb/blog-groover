@@ -58,7 +58,7 @@ O timbre é bem característico. O captador da ponte é maior e fica montado sob
 
 O formato Les Paul tem o corpo mais grosso, com tampo de maple sobre o mogno, e costuma ser o mais pesado dos formatos comuns. Também é o menos confortável para tocar sentado, porque o ponto de apoio fica fora do centro de gravidade da guitarra.
 
-O braço é colado ao corpo, e o som é encorpado, com bastante sustain.
+Na maioria, o braço é colado ao corpo, e o som é encorpado, com bastante sustain. Nem toda Les Paul tem braço colado: algumas, geralmente as mais simples, têm o braço parafusado.
 
 ## SG
 
@@ -80,7 +80,7 @@ Serve para iniciante? Serve. As Ibanez de entrada, como as GRG, são bem constru
 
 ## Braço colado ou parafusado
 
-Para quem está começando, não faz diferença. O braço colado, como no formato Les Paul, tende a dar um pouco mais de sustain. Isso é bom em alguns estilos e nem tanto em outros: no funk e no reggae, por exemplo, o som precisa ser curto e cortado. O que você deve levar em conta é o sustain que quer, não o tipo de braço em si.
+Para quem está começando, não faz diferença. O braço colado, comum no formato Les Paul, tende a dar um pouco mais de sustain. Isso é bom em alguns estilos e nem tanto em outros: no funk e no reggae, por exemplo, o som precisa ser curto e cortado. O que você deve levar em conta é o sustain que quer, não o tipo de braço em si.
 
 ## Escala longa ou curta
 
