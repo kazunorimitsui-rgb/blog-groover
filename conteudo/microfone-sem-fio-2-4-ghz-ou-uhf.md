@@ -55,4 +55,4 @@ Microfone sem fio é equipamento de radiofrequência e precisa de homologação 
 
 - [Dylan DC-2000](https://www.groover.com.br/p9216265): kit com dois microfones sem fio de 2,4 GHz, bateria recarregável, supercardioide, receptor com plugue P10 e case. Segundo a Dylan, alcance de até 30 metros em condições ideais. No nosso teste, funcionou a cerca de 10 metros com uma parede no caminho.
 - [Dylan DC-3000](https://www.groover.com.br/p9216264): o mesmo conceito, com duas pilhas AA por microfone (até 25 horas, segundo a Dylan), para quem não quer ficar sem microfone no meio do evento.
-- [Dylan TM-2](https://www.groover.com.br/p9196411): lapela sem fio duplo para celular e câmera, com USB-C e Lightning.
+- [Dylan TM-2](https://www.groover.com.br/p9196411): lapela sem fio duplo para celular e câmera, com USB-C e Lightning e alcance de até 40 metros, segundo a Dylan.

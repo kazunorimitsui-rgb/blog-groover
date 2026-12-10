@@ -39,6 +39,6 @@ fontes:
 
 Para gravar vídeo, live ou aula no celular, há lapelas sem fio cujo receptor liga direto no celular, sem cabo atravessando a sala. Confira a entrada do seu aparelho: USB-C ou Lightning.
 
-Exemplo na Groover: [Dylan TM-2](https://www.groover.com.br/p9196411), lapela sem fio dupla, com receptor USB-C e Lightning.
+Exemplo na Groover: [Dylan TM-2](https://www.groover.com.br/p9196411), lapela sem fio dupla, com receptor USB-C e Lightning e alcance de até 40 metros, segundo a Dylan.
 
 Veja também [Microfone para karaokê, igreja e eventos](/microfone-para-karaoke-igreja-e-eventos/) e [Microfone dinâmico ou condensador](/microfone-dinamico-ou-condensador/).
