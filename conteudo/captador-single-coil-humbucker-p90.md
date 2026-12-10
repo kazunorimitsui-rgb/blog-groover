@@ -98,7 +98,7 @@ Muita gente acha o timbre do ativo pouco orgânico, mas, dependendo do equipamen
 - **Dois humbuckers (HH):** braço e ponte, como na Les Paul.
 
 <div class="par"><figure><img src="/assets/img/formato-tele-tagima-tw55.jpg" alt="Guitarra Tele com dois captadores single coil" loading="lazy"><figcaption>Dois singles (SS): Tagima TW-55.</figcaption></figure><figure><img src="/assets/img/captacao-sss-aria-stg62.jpg" alt="Guitarra Strato com três captadores single coil" loading="lazy"><figcaption>Três singles (SSS): Aria Pro II STG-62.</figcaption></figure></div>
-<div class="par"><figure><img src="/assets/img/captacao-hss-tagima-tg540.jpg" alt="Guitarra Strato com humbucker na ponte e dois singles" loading="lazy"><figcaption>HSS: Tagima TG-540.</figcaption></figure><figure><img src="/assets/img/formato-lespaul-strinberg-lps280.jpg" alt="Guitarra Les Paul com dois humbuckers" loading="lazy"><figcaption>Dois humbuckers (HH): Strinberg LPS280.</figcaption></figure></div>
+<div class="par"><figure><img src="/assets/img/captacao-hss-tagima-tg540.jpg" alt="Guitarra Strato com humbucker na ponte e dois singles" loading="lazy"><figcaption>HSS: Tagima TG-540.</figcaption></figure><figure><img src="/assets/img/captacao-hh-ibanez-grgr131ex.jpg" alt="Guitarra Ibanez GRGR131EX preta fosca com dois humbuckers" loading="lazy"><figcaption>Dois humbuckers (HH): Ibanez GRGR131EX.</figcaption></figure></div>
 
 ### O cuidado com a HSS
 
