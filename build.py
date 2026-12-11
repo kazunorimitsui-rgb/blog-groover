@@ -44,7 +44,7 @@ ASSUNTOS = [
     {"nome": "Violão de aço", "slug": "violao-de-aco", "img": "assunto-violao-aco-giannini-drc.jpg", "intro": "Tampo, leque, cordas e como escolher o violão de aço."},
     {"nome": "Baixo", "slug": "baixo", "img": "assunto-baixo-tagima-tw66.jpg", "intro": "Primeiro baixo, modelos, ativo ou passivo, cordas e amplificador."},
     {"nome": "Microfones", "slug": "microfones", "img": "assunto-microfone-santo-angelo-sas100.jpg", "intro": "Com fio, sem fio, lapela e headset: o que muda e qual escolher."},
-    {"nome": "Viola caipira", "slug": "viola-caipira", "img": "assunto-viola-rozini-rv151.jpg", "intro": "História, afinações e como escolher a viola caipira."},
+    {"nome": "Viola caipira", "slug": "viola-caipira", "img": "assunto-viola-rozini-rv217.jpg", "intro": "História, afinações e como escolher a viola caipira."},
     {"nome": "Cavaquinho", "slug": "cavaquinho", "img": "assunto-cavaquinho-rozini-rc17.jpg", "intro": "História do cavaquinho e como escolher o seu."},
     {"nome": "Groover", "slug": "a-groover", "menu": "Como regulamos",
      "intro": "Como a Groover inspeciona e regula cada instrumento antes do envio."},
