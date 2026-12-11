@@ -97,10 +97,12 @@ def pagina(titulo, descricao, url, corpo, jsonld=None, imagem=None, tipo="articl
 {FONTES}
 <link rel="stylesheet" href="/assets/style.css">
 {ld}
+<script src="/assets/busca.js" defer></script>
 </head>
 <body>
 <header class="topo"><div class="dentro">
   <a class="logo" href="/"><img src="/assets/img/logo-groover.png" alt="Groover" width="115" height="32"><span>Blog</span></a>
+  <div class="busca"><input id="busca-campo" type="search" placeholder="Buscar no blog" aria-label="Buscar no blog" autocomplete="off"><div id="busca-resultados" class="busca-resultados" hidden></div></div>
   <a class="botao" href="{LOJA}">Ir para a loja</a>
 </div></header>
 {corpo}
@@ -201,6 +203,22 @@ def html_indice(arts):
                   BASE + "/", corpo, ld, tipo="website")
 
 
+def texto_puro(md):
+    t = re.sub(r"<[^>]+>", " ", md)
+    t = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", t)
+    t = re.sub(r"[#*_>|`-]+", " ", t)
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def indice_busca(a):
+    """Entrada do índice de busca (busca.json) usado por assets/busca.js."""
+    titulos = re.findall(r"^#{2,3}\s+(.+)$", a["corpo"], re.M)
+    faq = " ".join(f.get("p", "") for f in (a.get("faq") or []))
+    return {"t": a["titulo"], "s": a["slug"], "a": a["assunto"], "d": a["descricao"],
+            "r": a.get("resposta_curta") or "", "h": " ".join(titulos) + " " + faq,
+            "x": texto_puro(a["corpo"])[:6000]}
+
+
 def main():
     preview = "--preview" in sys.argv
     destino = RAIZ / ("preview" if preview else "docs")
@@ -221,6 +239,7 @@ def main():
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(html_artigo(a, arts), encoding="utf-8")
     (destino / "index.html").write_text(html_indice(arts), encoding="utf-8")
+    (destino / "busca.json").write_text(json.dumps([indice_busca(a) for a in arts], ensure_ascii=False), encoding="utf-8")
 
     urls = [BASE + "/"] + [f"{BASE}/{a['slug']}/" for a in arts if a["status"] == "publicado"]
     mapa = "".join(f"<url><loc>{u}</loc></url>" for u in urls)
