@@ -34,11 +34,15 @@ Sem cabo, a guitarra não liga em nada: nem no amplificador, nem na pedaleira. E
 
 Praticamente todas as marcas mandam um cabo simples na caixa da guitarra. Na nossa experiência, esse cabo costuma ser muito ruim: às vezes já vem com defeito e quebra com pouco tempo de uso. Por isso nem citamos esse cabo nos nossos anúncios. Vale comprar um cabo de marca, mesmo que seja um modelo simples, como o Santo Angelo Ninja, com [plugue reto](https://www.groover.com.br/p6440309) ou [plugue em L](https://www.groover.com.br/p6440308), ou o [Tecniforte Rai](https://www.groover.com.br/p9216274).
 
+<figure><img src="/assets/img/cabo-santo-angelo-ninja.jpg" alt="Cabo Santo Angelo Ninja para guitarra enrolado na embalagem" loading="lazy"><figcaption>Cabo de marca simples: Santo Angelo Ninja.</figcaption></figure>
+
 Para tocar em casa, um cabo de 3 metros basta. Cabo muito longo tende a perder agudos e deixar o som mais abafado; use o menor que for confortável.
 
 ### Amplificador ou pedaleira
 
 Para começar a tocar em casa, um amplificador pequeno resolve. Um mini amplificador como o [Giannini GB-5 Bulldog](https://www.groover.com.br/p9052637) tem saída de fone, para estudar sem incomodar ninguém. Se quiser um pouco mais de volume, o [Borne F60](https://www.groover.com.br/p9128381) e o Borne G30 são boas opções de amplificador de estudo.
+
+<figure><img src="/assets/img/mini-amplificador-giannini-gb5.jpg" alt="Mini amplificador Giannini GB-5 Bulldog na frente de uma guitarra formato Les Paul" loading="lazy"><figcaption>Mini amplificador para estudar em casa: Giannini GB-5 Bulldog.</figcaption></figure>
 
 Outra opção é uma pedaleira com simulação de amplificador, que serve para tocar no fone, ligar num amplificador ou direto na mesa de som. E, se a ideia é soar bem em casa, o amplificador costuma ser o melhor investimento, mais até do que uma guitarra melhor. Explicamos isso em [Guitarra barata ou cara](/guitarra-barata-ou-cara/).
 
@@ -47,6 +51,8 @@ Outra opção é uma pedaleira com simulação de amplificador, que serve para t
 ### Palheta
 
 Dependendo do que você vai tocar, ela é indispensável. E é uma coisa que se perde com frequência, então vale ter algumas de reserva. Espessuras diferentes também mudam o som. Um pacote de palhetas de celuloide como as D'Addario pretas já resolve. Elas vêm em espessura leve ([1CBK4](https://www.groover.com.br/p5475742)), média ([1CBK6](https://www.groover.com.br/p5475744)) e pesada ([1CBK7](https://www.groover.com.br/p5475745)).
+
+<figure><img src="/assets/img/palhetas-daddario-celuloide-pretas.jpg" alt="Palhetas D'Addario de celuloide pretas" loading="lazy"><figcaption>Palhetas de celuloide D'Addario.</figcaption></figure>
 
 ### Bag
 
