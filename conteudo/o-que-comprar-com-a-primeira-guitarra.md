@@ -4,7 +4,7 @@ slug: o-que-comprar-com-a-primeira-guitarra
 descricao: 'Guitarra sozinha não faz som. Veja o que é indispensável comprar junto (cabo e amplificador ou pedaleira), o que depende do seu uso (palheta, bag, correia, suporte) e o que pode esperar (afinador).'
 assunto: Guitarra
 status: publicado
-atualizado: '2026-12-10'
+atualizado: '2026-12-14'
 resposta_curta: 'A guitarra sozinha não faz som. Indispensável desde o primeiro dia: um cabo e um amplificador (ou uma pedaleira com saída de fone). Depois vêm os itens que dependem do seu uso: palheta, bag, correia e suporte. O afinador pode esperar, porque um aplicativo gratuito no celular resolve no começo.'
 faq:
 - p: 'A guitarra já vem com cabo?'
