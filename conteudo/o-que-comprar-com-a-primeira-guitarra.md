@@ -46,7 +46,7 @@ Outra opção é uma pedaleira com simulação de amplificador, que serve para t
 
 ### Palheta
 
-Dependendo do que você vai tocar, ela é indispensável. E é uma coisa que se perde com frequência, então vale ter algumas de reserva. Espessuras diferentes também mudam o som. Um pacote como o das [Dunlop Tortex](https://www.groover.com.br/p5435737) já resolve.
+Dependendo do que você vai tocar, ela é indispensável. E é uma coisa que se perde com frequência, então vale ter algumas de reserva. Espessuras diferentes também mudam o som. Um pacote de palhetas de celuloide como as D'Addario pretas já resolve. Elas vêm em espessura leve ([1CBK4](https://www.groover.com.br/p5475742)), média ([1CBK6](https://www.groover.com.br/p5475744)) e pesada ([1CBK7](https://www.groover.com.br/p5475745)).
 
 ### Bag
 
