@@ -54,7 +54,7 @@ Na faixa de entrada, a diferença entre as marcas nacionais é pequena e está m
 
 - **Tagima:** tem a maior variedade de modelos de entrada, como a Strato TG-580 e as Telecaster TW-55 e TW-88.
 - **Seizi:** na linha Fun, a Vintage Budokan tem formato Strato tradicional, braço de roasted maple e trastes de inox, que duram mais. A linha Katana tem um visual mais agressivo.
-- **Giannini:** a G-101 é uma Strato HSS de entrada, boa para quem quer gastar menos.
+- **Giannini:** a G-101 é uma Strato HSS de entrada, boa para quem quer gastar menos. A G-102 é a versão com dois humbuckers, e a Telecaster Sonic Plus atende quem prefere o formato Tele.
 
 Mais importante que a marca é a guitarra chegar bem regulada.
 
