@@ -27,7 +27,7 @@ Quando alguém nos pede uma guitarra para começar, a primeira pergunta é: o qu
 - **Pop, blues, MPB, um pouco de tudo:** Strato. Com captação HSS, dois singles e um humbucker, ela vai do som limpo ao distorcido.
 - **Louvor e música de igreja:** tem muita gente começando por aqui. O louvor usa bastante distorção, com delay e reverb. Indicamos pelo menos um humbucker na ponte, como numa Strato HSS.
 - **Rock mais pesado e metal:** dois humbuckers (HH), que seguram melhor a distorção sem ruído.
-- **Country, pop e rock clássico:** Telecaster, com o som estalado característico.
+- **Country, pop e rock clássico:** Telecaster, com o som estalado característico. Uma Strato com três captadores single coil também vai bem nesses estilos.
 
 Não existe guitarra proibida para um estilo, mas algumas são mais práticas que outras. Uma Telecaster tradicional para heavy metal, por exemplo, costuma não ser o caminho mais fácil. Veja [Single coil, humbucker ou P-90](/captador-single-coil-humbucker-p90/) e [Formatos de guitarra](/formatos-de-guitarra/).
 
