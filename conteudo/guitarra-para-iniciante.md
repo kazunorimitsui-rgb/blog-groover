@@ -52,7 +52,7 @@ Veja [Precisa de amplificador para tocar guitarra?](/precisa-de-amplificador/) e
 
 Na faixa de entrada, a diferença entre as marcas nacionais é pequena e está mais no design e nos detalhes.
 
-- **Tagima:** tem a maior variedade de modelos de entrada, como as Strato TG-530 e TG-540 e as Telecaster TW-55 e TW-88.
+- **Tagima:** tem a maior variedade de modelos de entrada, como a Strato TG-580 e as Telecaster TW-55 e TW-88.
 - **Seizi:** na linha Fun, a Vintage Budokan tem formato Strato tradicional, braço de roasted maple e trastes de inox, que duram mais. A linha Katana tem um visual mais agressivo.
 - **Giannini:** a G-101 é uma Strato HSS de entrada, boa para quem quer gastar menos.
 
@@ -60,10 +60,10 @@ Mais importante que a marca é a guitarra chegar bem regulada.
 
 ### Exemplos na Groover
 
-- **Strato HSS:** [Tagima TG-540](https://www.groover.com.br/p9121557), [Giannini G-101](https://www.groover.com.br/p9247622), [Seizi Fun Vintage Budokan](https://www.groover.com.br/p9245996).
-- **Strato:** [Tagima TG-530](https://www.groover.com.br/p9085757).
-- **Telecaster:** [Tagima TW-55](https://www.groover.com.br/p9117233).
-- **Dois humbuckers:** [Tagima TW-88 HH](https://www.groover.com.br/p8959057), [Tagima TG-525](https://www.groover.com.br/p9026944).
+- **Strato HSS:** [Giannini G-101](https://www.groover.com.br/p9247622), [Tagima TG-580](https://www.groover.com.br/p8884536), [Seizi Fun Vintage Budokan](https://www.groover.com.br/p9245996).
+- **Strato com três singles:** [Aria Pro II STG-62](https://www.groover.com.br/p9149925).
+- **Telecaster:** [Giannini Telecaster Sonic Plus](https://www.groover.com.br/p9011681), [Tagima TW-55](https://www.groover.com.br/p9117233).
+- **Dois humbuckers:** [Giannini G-102 Strato HH](https://www.groover.com.br/p9247625), [Tagima TW-88 HH](https://www.groover.com.br/p8959057), [Tagima TG-525](https://www.groover.com.br/p9026944).
 
 ## Qual corda?
 
