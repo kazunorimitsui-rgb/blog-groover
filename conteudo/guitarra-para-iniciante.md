@@ -29,7 +29,7 @@ Quando alguém nos pede uma guitarra para começar, a primeira pergunta é: o qu
 - **Rock mais pesado e metal:** dois humbuckers (HH), que seguram melhor a distorção sem ruído.
 - **Country, pop e rock clássico:** Telecaster, com o som estalado característico. Uma Strato com três captadores single coil também vai bem nesses estilos.
 
-Não existe guitarra proibida para um estilo, mas algumas são mais práticas que outras. Uma Telecaster tradicional para heavy metal, por exemplo, costuma não ser o caminho mais fácil. Veja [Single coil, humbucker ou P-90](/captador-single-coil-humbucker-p90/) e [Formatos de guitarra](/formatos-de-guitarra/).
+Não existe guitarra proibida para um estilo, mas algumas são mais práticas que outras. Uma Telecaster tradicional para heavy metal, por exemplo, costuma não ser o caminho mais fácil. Mas existem Telecasters com captadores humbucker que funcionam no heavy metal sem nenhum problema. Veja [Single coil, humbucker ou P-90](/captador-single-coil-humbucker-p90/) e [Formatos de guitarra](/formatos-de-guitarra/).
 
 <figure><img src="/assets/img/formato-strato-giannini-g101.jpg" alt="Guitarra formato Strato Giannini G-101 preta com captação HSS" loading="lazy"><figcaption>Strato HSS de entrada: Giannini G-101.</figcaption></figure>
 
