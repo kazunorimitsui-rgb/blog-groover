@@ -32,7 +32,7 @@ Sem cabo, a guitarra não liga em nada: nem no amplificador, nem na pedaleira. E
 
 ### Cabo
 
-Praticamente todas as marcas mandam um cabo simples na caixa da guitarra. Na nossa experiência, esse cabo costuma ser muito ruim: às vezes já vem com defeito e quebra com pouco tempo de uso. Por isso nem citamos esse cabo nos nossos anúncios. Vale comprar um cabo de marca, mesmo que seja um modelo simples, como o [Santo Angelo Acoustic](https://www.groover.com.br/p9216859) ou o [Tecniforte Rai](https://www.groover.com.br/p9216274).
+Praticamente todas as marcas mandam um cabo simples na caixa da guitarra. Na nossa experiência, esse cabo costuma ser muito ruim: às vezes já vem com defeito e quebra com pouco tempo de uso. Por isso nem citamos esse cabo nos nossos anúncios. Vale comprar um cabo de marca, mesmo que seja um modelo simples, como o [Santo Angelo Ninja](https://www.groover.com.br/p6440308) ou o [Tecniforte Rai](https://www.groover.com.br/p9216274).
 
 Para tocar em casa, um cabo de 3 metros basta. Cabo muito longo tende a perder agudos e deixar o som mais abafado; use o menor que for confortável.
 

@@ -68,6 +68,7 @@ A única opção que não mexe no violão é o captador magnético de boca, que 
 
 ## No palco: o que ajuda além do captador
 
+- **Um cabo de marca:** o cabo é o primeiro suspeito quando aparece chiado ou falha. Para violão, o [Santo Angelo Acoustic](https://www.groover.com.br/p9216859) é um modelo feito para instrumento acústico.
 - **Direct box (DI):** converte o sinal do violão para o cabo comprido até a mesa e evita chiado. Se o violão já tem pré, uma DI simples costuma bastar.
 - **Pré externo ou pedal:** pode corrigir a equalização do piezo e reduzir o som "de plástico".
 - **O amplificador conta.** O violão eletroacústico soa melhor em amplificador acústico ou de faixa ampla. Amplificador de guitarra colore o som do violão. Veja [Precisa de amplificador?](/precisa-de-amplificador/).
