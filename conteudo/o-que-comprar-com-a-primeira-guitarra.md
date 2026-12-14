@@ -38,7 +38,7 @@ Para tocar em casa, um cabo de 3 metros basta. Cabo muito longo tende a perder a
 
 ### Amplificador ou pedaleira
 
-Para começar a tocar em casa, um amplificador pequeno resolve. Um mini amplificador como o [Giannini GB-5 Bulldog](https://www.groover.com.br/p9052637) tem saída de fone, para estudar sem incomodar ninguém.
+Para começar a tocar em casa, um amplificador pequeno resolve. Um mini amplificador como o [Giannini GB-5 Bulldog](https://www.groover.com.br/p9052637) tem saída de fone, para estudar sem incomodar ninguém. Se quiser um pouco mais de volume, o [Borne F60](https://www.groover.com.br/p9128381) e o Borne G30 são boas opções de amplificador de estudo.
 
 Outra opção é uma pedaleira com simulação de amplificador, que serve para tocar no fone, ligar num amplificador ou direto na mesa de som. E, se a ideia é soar bem em casa, o amplificador costuma ser o melhor investimento, mais até do que uma guitarra melhor. Explicamos isso em [Guitarra barata ou cara](/guitarra-barata-ou-cara/).
 
