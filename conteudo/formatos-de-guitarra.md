@@ -42,7 +42,7 @@ Mesmo assim, cada formato tem suas vantagens e desvantagens.
 
 A Strato tem o corpo mais fino e recortado nas bordas, que se encaixa no corpo de quem toca. É uma guitarra equilibrada e confortável, inclusive para tocar sentado.
 
-A maioria das Stratos tem ponte com alavanca (tremolo). Essa ponte se mexe: quando você empurra a corda para o lado para a nota subir (o bend), a ponte acompanha um pouco esse movimento. Por isso, é preciso empurrar a corda um pouco mais para chegar na nota. Explicamos os tipos de ponte em [Ponte fixa, tremolo ou Floyd Rose](/ponte-fixa-tremolo-floyd-rose/).
+A maioria das Stratos tem ponte com alavanca (tremolo). Essa ponte se mexe: quando você empurra a corda para o lado para a nota subir (o bend), a ponte acompanha um pouco esse movimento. Isso é normal e faz parte do projeto da ponte: não estraga nada nem desregula a guitarra. A única diferença é que você precisa empurrar a corda um pouco mais para chegar na nota. Explicamos os tipos de ponte em [Ponte fixa, tremolo ou Floyd Rose](/ponte-fixa-tremolo-floyd-rose/).
 
 ## Tele
 
