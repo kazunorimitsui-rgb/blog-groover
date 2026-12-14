@@ -70,13 +70,13 @@ Se você vai tocar de pé, precisa de correia. Para tocar sentado, ela pode espe
 
 Um suporte deixa a guitarra à mão e evita que ela fique encostada na parede ou deitada no sofá. Mas depende da sua casa. Se você tem animais de estimação, cuidado: eles podem derrubar o instrumento, roer o cabo ou a própria guitarra. Nesse caso, prefira o [suporte de parede](https://www.groover.com.br/p4696012), que tende a ser mais seguro, ou guarde a guitarra dentro da bag, no armário.
 
-<figure><img src="/assets/img/suporte-parede-hercules-gsp38wb.jpg" alt="Suporte de parede Hercules GSP38WB Plus com base de madeira" loading="lazy"><figcaption>Suporte de parede: Hercules GSP38WB Plus.</figcaption></figure>
+<figure><img src="/assets/img/suporte-parede-hercules-gsp38wb.jpg" alt="Suporte de parede Hercules GSP38WB Plus com base de madeira fixado numa parede de tijolos" loading="lazy"><figcaption>Suporte de parede: Hercules GSP38WB Plus.</figcaption></figure>
 
 ## Pode esperar: afinador
 
 No começo, um aplicativo gratuito de afinador no celular resolve. Um afinador de clipe, como o [D'Addario Eclipse](https://www.groover.com.br/p5781229), ajuda depois, porque lê a vibração do instrumento e funciona mesmo em lugar barulhento.
 
-<figure><img src="/assets/img/afinador-daddario-eclipse.jpg" alt="Afinador de clipe D'Addario Eclipse preso na cabeça de uma guitarra" loading="lazy"><figcaption>Afinador de clipe preso na cabeça da guitarra: D'Addario Eclipse.</figcaption></figure>
+<figure><img src="/assets/img/afinador-daddario-eclipse.jpg" alt="Afinador de clipe D'Addario Eclipse ao lado de uma palheta Groover" loading="lazy"><figcaption>Afinador de clipe: D'Addario Eclipse.</figcaption></figure>
 
 ## Resumo
 
