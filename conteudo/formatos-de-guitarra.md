@@ -42,13 +42,13 @@ Mesmo assim, cada formato tem suas vantagens e desvantagens.
 
 A Strato tem o corpo mais fino e recortado nas bordas, que se encaixa no corpo de quem toca. É uma guitarra equilibrada e confortável, inclusive para tocar sentado.
 
-A maioria das Stratos tem ponte com alavanca (tremolo). No bend, essa ponte cede um pouco junto com a corda.
+A maioria das Stratos tem ponte com alavanca (tremolo). Essa ponte se mexe: quando você empurra a corda para o lado para a nota subir (o bend), a ponte acompanha um pouco esse movimento. Por isso, é preciso empurrar a corda um pouco mais para chegar na nota. Explicamos os tipos de ponte em [Ponte fixa, tremolo ou Floyd Rose](/ponte-fixa-tremolo-floyd-rose/).
 
 ## Tele
 
 <div class="par"><figure><img src="/assets/img/formato-tele-tagima-tw55.jpg" alt="Guitarra formato Tele Tagima TW-55 com dois singles e ponte fixa" loading="lazy"><figcaption>A Tele tradicional: Tagima TW-55, dois singles.</figcaption></figure><figure><img src="/assets/img/formato-tele-hh-tagima-tw88.jpg" alt="Guitarra formato Tele Tagima TW-88 com dois humbuckers" loading="lazy"><figcaption>A mesma silhueta com dois humbuckers: Tagima TW-88.</figcaption></figure></div>
 
-A Telecaster é mais simples: dois captadores e ponte fixa. Na ponte fixa da Tele, o bend é mais firme; na Strato com alavanca, a ponte cede um pouco junto com a corda. Para quem não está acostumado, o bend na Tele pode parecer mais difícil.
+A Telecaster é mais simples: dois captadores e ponte fixa. Como a ponte da Tele não se mexe, o bend fica mais firme: a corda resiste mais quando você empurra. Para quem não está acostumado, o bend na Tele pode parecer mais difícil do que na Strato.
 
 O timbre é bem característico. O captador da ponte é maior e fica montado sobre uma placa de metal, o que dá o som brilhante e "estalado" típico da Tele. Ela serve para vários estilos, mas tem fama de ser mais difícil de domar: com menos recursos, quem toca precisa saber o que está fazendo.
 
