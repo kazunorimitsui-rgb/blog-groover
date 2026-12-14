@@ -56,7 +56,7 @@ O timbre é bem característico. O captador da ponte é maior e fica montado sob
 
 <figure><img src="/assets/img/formato-lespaul-tagima-almach.jpg" alt="Guitarra formato Les Paul Tagima Almach preta fosca, desenho mais agressivo" loading="lazy"><figcaption>Les Paul com desenho próprio: Tagima Almach.</figcaption></figure>
 
-O formato Les Paul tem o corpo mais grosso, com tampo de maple sobre o mogno, e costuma ser o mais pesado dos formatos comuns. Também é o menos confortável para tocar sentado, porque o ponto de apoio fica fora do centro de gravidade da guitarra.
+O formato Les Paul tem o corpo mais grosso e com o tampo arqueado. A combinação clássica é um tampo de maple sobre o corpo de mogno, mas a maioria das guitarras mais simples não usa essas madeiras: muitas têm o corpo inteiro de basswood, com o tampo esculpido na mesma peça, como a Tagima Almach. Costuma ser o mais pesado dos formatos comuns. Também é o menos confortável para tocar sentado, porque o ponto de apoio fica fora do centro de gravidade da guitarra.
 
 Na maioria, o braço é colado ao corpo, e o som é encorpado, com bastante sustain. Nem toda Les Paul tem braço colado: algumas, geralmente as mais simples, têm o braço parafusado.
 
