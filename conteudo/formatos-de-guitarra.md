@@ -4,7 +4,7 @@ slug: formatos-de-guitarra
 descricao: O formato da guitarra é questão de gosto e não prende mais a um estilo. Veja o que muda no peso, no conforto, no bend e no sustain entre Strato, Tele, Les Paul, SG e superstrato.
 assunto: Guitarra
 status: publicado
-atualizado: '2026-12-09'
+atualizado: '2026-12-14'
 resposta_curta: O formato da guitarra é, antes de tudo, questão de gosto. Hoje ele não prende mais a um estilo, porque quase todo formato existe com qualquer combinação de captadores. O que muda de um para outro é o peso, o conforto, a ponte e o sustain. Escolha o formato que você tem vontade de pegar para tocar.
 faq:
 - p: Qual o melhor formato de guitarra para iniciante?
@@ -28,7 +28,7 @@ fontes:
 
 ## O formato é gosto
 
-O primeiro critério é o gosto. Se você não se identifica com o formato da guitarra, dificilmente vai ter prazer em tocar. E esse gosto quase sempre vem de quem nos inspira: um guitarrista que toca de Les Paul, de Strato, de Tele, de Ibanez ou de SG, como o Angus Young, do AC/DC. Se você olha para a guitarra e acha bonita, vai ter vontade de pegar e vai se desenvolver com ela.
+O primeiro critério é o gosto. Se você não se identifica com o formato da guitarra, dificilmente vai ter prazer em tocar. E esse gosto quase sempre vem de quem nos inspira: um guitarrista que toca de Strato, como o Jimi Hendrix; de Tele, como o Keith Richards, dos Rolling Stones; de Les Paul, como o Slash; de SG, como o Angus Young, do AC/DC; ou de superstrato Ibanez, como o Steve Vai. Se você olha para a guitarra e acha bonita, vai ter vontade de pegar e vai se desenvolver com ela.
 
 Antigamente, cada formato era associado a um estilo. Hoje essa associação é bem mais solta: há Tele com dois humbuckers para rock e heavy metal, Strato com humbucker, e quase todas as combinações de captadores em quase todos os formatos. Veja [Captador de guitarra: single coil, humbucker ou P-90?](/captador-single-coil-humbucker-p90/).
 
