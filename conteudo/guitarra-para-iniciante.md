@@ -3,7 +3,7 @@ titulo: 'Guitarra para iniciante: como escolher a primeira'
 slug: guitarra-para-iniciante
 descricao: 'Comece pelo estilo que você quer tocar, compre a guitarra regulada, com corda 009, e separe parte do orçamento para o amplificador. Veja qual formato e captação combinam com cada estilo e os erros mais comuns.'
 assunto: Guitarra
-status: revisao
+status: publicado
 atualizado: '2026-12-10'
 resposta_curta: 'Comece pelo estilo que você quer tocar. Para pop, blues e um pouco de tudo, uma Strato com captação HSS é a escolha mais versátil. Compre a guitarra já regulada, com corda 009, e não escolha só pelo menor preço. E lembre que a guitarra não toca sozinha: separe parte do orçamento para o cabo e o amplificador ou para uma forma de tocar no fone.'
 faq:
