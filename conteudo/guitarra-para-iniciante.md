@@ -35,6 +35,12 @@ Não existe guitarra proibida para um estilo, mas algumas são mais práticas qu
 
 ## A guitarra não toca sozinha
 
+Muita gente, principalmente pais que vão dar a primeira guitarra, não sabe que a guitarra elétrica precisa de um amplificador para ser ouvida. Ligada sozinha, ela quase não faz som.
+
+Também não adianta ligar direto num fone de ouvido comum, nem com adaptador de P10 para P2. O sinal que sai da guitarra é fraco e tem impedância diferente da que o fone espera: na prática, você não ouve nada.
+
+Ligar num aparelho de som de casa, mesmo que ele tenha entrada P10, também não é uma boa ideia. Esses aparelhos não foram feitos para o sinal da guitarra, e na nossa experiência você corre o risco de estragar o alto-falante. Vale o mesmo para baixo e violão: cada um precisa do seu amplificador.
+
 Você vai precisar de um cabo e de algum jeito de ouvir a guitarra:
 
 - **Amplificador pequeno de estudo:** para tocar em casa, um amplificador pequeno resolve. Se tiver saída de fone, melhor ainda.
