@@ -42,6 +42,8 @@ O lado ruim aparece na produção em massa: as unidades de um mesmo modelo varia
 
 ### O tampo é a maior parte do som
 
+<figure><img src="/assets/img/luthier-escolha-do-tampo.jpg" alt="Luthier escolhendo tampo de violão pelo som" loading="lazy"><figcaption>Na Carvalho Luthieria, cada tampo é escolhido pelo som antes da aparência.</figcaption></figure>
+
 Para o Samuel Carvalho, o tampo responde por cerca de 70% do som do violão. Ele usa tampos com pelo menos dez anos de corte e escolhe cada um pelo som, batendo e ouvindo, antes da aparência. Na avaliação dele, um tampo com só dois anos de corte deixa o violão com som de violão de fábrica, mesmo com o melhor jacarandá no fundo.
 
 - **Spruce:** timbre mais brilhante, mais cores. O violão demora alguns meses para "abrir".
@@ -55,19 +57,27 @@ O tampo quase sempre é feito de duas metades da mesma peça, abertas como um li
 
 ### O leque segura a força das cordas sem matar o som
 
+<figure><img src="/assets/img/luthier-leque-do-tampo.jpg" alt="Tampo de violão clássico com o leque colado" loading="lazy"><figcaption>O leque: varetas coladas por dentro do tampo.</figcaption></figure>
+
 As seis cordas de nylon puxam o tampo com cerca de 40 kg; numa corda de tensão alta da D'Addario, a soma passa de 39 kg. O leque, as varetas coladas por dentro do tampo, precisa aguentar essa força por décadas sem estufar e, ao mesmo tempo, deixar o tampo vibrar. Os luthiers partem do sistema de Antonio de Torres, de sete varetas em leque, e cada um tem o seu "tempero". Na Carvalho, há uma trava extra entre a boca e o cavalete, região onde o tampo costuma estufar. Veja [Leque em X](/leque-em-x/), sobre o violão de aço.
 
 ### Fundo e laterais: maciço ou laminado
 
+<figure><img src="/assets/img/luthier-prensagem-lateral.jpg" alt="Prensagem da lateral do violão na forma" loading="lazy"><figcaption>Na Carvalho, as laterais são prensadas uma a uma no formato do violão.</figcaption></figure>
+
 No violão clássico, o tampo precisa ser maciço. Já o fundo e as laterais podem ser laminados de boa qualidade. Segundo o Samuel, o que faz um bom laminado projetar são as camadas internas, que deixam a caixa rígida. E o laminado não racha com mudança brusca de clima, uma vantagem para quem viaja.
 
 ### Acabamento fino
+
+<figure><img src="/assets/img/luthier-polimento.jpg" alt="Polimento do verniz de um violão de luthier" loading="lazy"><figcaption>Polimento no disco, depois de lixar o verniz até ficar liso como vidro.</figcaption></figure>
 
 Menos verniz, mais som. O verniz é uma camada de plástico que endurece; o luthier aplica, lixa até a madeira e repete, só até fechar os poros e dar brilho. É trabalho manual e demorado.
 
 ## Cuidado: violão de luthier caro também pode vir com defeito
 
 A luthieria se popularizou, e hoje há muitos construtores. O Fabio Lima alerta para violões de luthier de R$ 6 mil a R$ 8 mil com problema de montagem, como oitava fora ou corda batendo no traste. Isso não pode acontecer num instrumento desse preço.
+
+<figure><img src="/assets/img/luthier-teste-final.jpg" alt="Músico testando violão de luthier antes da entrega" loading="lazy"><figcaption>Antes de sair, cada violão da Carvalho é tocado para conferir trastejamento e conforto.</figcaption></figure>
 
 Antes de comprar:
 
@@ -77,6 +87,8 @@ Antes de comprar:
 - Na dúvida, peça ajuda a quem entende para não comprar gato por lebre.
 
 ## Quando dar o salto
+
+<figure><img src="/assets/img/luthier-cabeca-violao-classico.jpg" alt="Cabeça de violão clássico de luthier no estúdio do Fabio Lima" loading="lazy"><figcaption>Violões do acervo do Fabio Lima.</figcaption></figure>
 
 O Fabio Lima resume assim: o que importa é o músico, não o instrumento. Quem está começando não percebe a diferença, nem tocando nem ouvindo, porque o "ouvido" é treinado com prática. A hora de trocar é quando você sente a necessidade: ao tocar um instrumento melhor, percebe graves e volume que o seu não entrega.
 
