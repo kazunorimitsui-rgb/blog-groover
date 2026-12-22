@@ -44,12 +44,16 @@ Outros sinais de que o braço pode precisar de ajuste: cordas que ficaram altas 
 
 ## Os dois tipos de tensor
 
+<figure><img src="/assets/img/tensor-barra-de-aco.jpg" alt="Tensor de violão: barra de aço que vai dentro do braço" loading="lazy"><figcaption>O tensor é uma barra de aço que fica dentro do braço e equilibra a força das cordas.</figcaption></figure>
+
 - **Ação simples:** faz força só contra as cordas. Apertando, o braço fica mais reto. Soltando, quem curva o braço é a própria tensão das cordas. Se você soltar demais, a porca pode sair do lugar.
 - **Ação dupla:** faz força para os dois lados, contra e a favor das cordas. Hoje é comum nos instrumentos novos.
 
 Um jeito de saber qual é o seu: girando no sentido anti-horário, o tensor de ação dupla chega a um ponto em que trava e começa a ficar duro, porque passa a empurrar para o outro lado. O de ação simples vai ficando cada vez mais solto.
 
 ## Para que lado girar?
+
+<figure><img src="/assets/img/tensor-ponta-e-chave.jpg" alt="Ponta do tensor com a chave encaixada" loading="lazy"><figcaption>A chave encaixa na porca da ponta do tensor. É por ela que você gira.</figcaption></figure>
 
 Olhando de frente para a porca do tensor:
 
@@ -62,11 +66,15 @@ O tensor mexe na curvatura do braço. A altura das cordas na ponta da escala dep
 
 ## Passo a passo
 
+<figure><img src="/assets/img/tensor-ajuste-pela-boca.jpg" alt="Ajuste do tensor pela boca do violão de aço" loading="lazy"><figcaption>Na maioria dos violões de aço, o tensor é ajustado pela boca, com as cordas um pouco soltas.</figcaption></figure>
+
 1. **Solte um pouco as cordas.** Fica mais fácil chegar ao tensor pela boca e você não força a rosca.
 2. **Encaixe a chave até o fundo.** Use a chave que veio com o violão. Cada tensor pode pedir uma medida diferente, e chave folgada espana a porca. Se perdeu a chave, qualquer loja de ferragens tem, desde que seja da medida exata.
 3. **Gire pouco.** No máximo um quarto de volta. É normal o tensor estar um pouco duro, mas não force.
 4. **Afine e confira.** Afine de novo e veja como ficou a altura das cordas. Se precisar, repita mais um quarto de volta. O braço continua se acomodando por algumas horas, então vale conferir de novo no dia seguinte.
 5. **Na dúvida, pare.** Se o tensor estiver travado, duro demais ou sem efeito, leve a um luthier. Um tensor espanado pode custar o braço do violão.
+
+<figure><img src="/assets/img/tensor-chave-allen.jpg" alt="Chave Allen do tensor do violão" loading="lazy"><figcaption>Use a chave que veio com o violão: cada tensor pode pedir uma medida diferente.</figcaption></figure>
 
 Mais cuidados com o violão em [Cuidados com o violão](/cuidados-com-o-violao/).
 
