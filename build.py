@@ -372,6 +372,9 @@ def indice_busca(a):
             "x": texto_puro(a["corpo"])[:6000]}
 
 
+INDEXNOW_KEY = "3797904f0a922c56acf78ee78c767b9b"
+
+
 def main():
     preview = "--preview" in sys.argv
     destino = RAIZ / ("preview" if preview else "docs")
@@ -412,6 +415,8 @@ def main():
     if not preview:
         (destino / "CNAME").write_text("blog.groover.com.br\n", encoding="utf-8")
         (destino / ".nojekyll").write_text("", encoding="utf-8")
+        # IndexNow (Bing, Yandex etc.): chave pública de verificação, Kazu 22/12/2026
+        (destino / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY, encoding="utf-8")
     print(f"{destino.name}: {len(arts)} artigo(s)")
 
 
