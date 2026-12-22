@@ -22,6 +22,11 @@ fontes:
   url: https://www.daddario.com/globalassets/pdfs/accessories/tension_chart_13934.pdf
 ---
 
+
+Fizemos o teste: o mesmo Giannini GNC10 com as cordas originais e com Savarez.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/uwuig9uBPdo" title="Trocar as cordas muda o som do violão? Giannini GNC10 com cordas originais x Savarez" loading="lazy" allowfullscreen></iframe></div>
+
 ## De onde veio a corda de nylon?
 
 Até a Segunda Guerra, as primas eram de tripa de carneiro ou de boi, e os bordões tinham núcleo de seda. Na guerra, a tripa foi desviada para fio de sutura cirúrgica e ficou escassa e irregular.

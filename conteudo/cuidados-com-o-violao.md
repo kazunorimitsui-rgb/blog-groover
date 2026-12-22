@@ -22,6 +22,11 @@ fontes:
   url: https://www.stewmac.com/video-and-ideas/online-resources/learn-about-truss-rod-installation-and-repair/dont-be-nervous-about-adjusting-that-truss-rod/
 ---
 
+
+No vídeo abaixo mostramos a limpeza e a conservação na prática.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/UA8MRM0BI2g" title="Meu primeiro violão: limpeza e conservação de violões, guitarras e baixos" loading="lazy" allowfullscreen></iframe></div>
+
 ## Como limpar o violão
 
 - **Depois de tocar:** passe uma flanela ou um pano de microfibra nas cordas e no corpo. Use um pano para as cordas e outro para o corpo.

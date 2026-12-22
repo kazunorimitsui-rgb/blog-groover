@@ -40,6 +40,11 @@ capa:
   legenda: ToneRite instalado em um violão na nossa bancada.
 ---
 
+
+Testamos isso na prática: um Tagima Baby Mahogany antes e depois de 144 horas de ToneRite.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/yzMfYvBDbSs" title="Como fica o violão Tagima Baby Mahogany após 144 horas de ToneRite" loading="lazy" allowfullscreen></iframe></div>
+
 ## O que a ciência confirma: a madeira envelhece
 
 Com as décadas, a madeira passa por mudanças químicas: parte da hemicelulose se degrada e a celulose se reorganiza. Um estudo que comparou madeira de instrumentos com 121 a 296 anos com madeira nova encontrou mais velocidade do som e menos amortecimento na madeira antiga. É esse envelhecimento que fabricantes como Yamaha, Martin e Taylor tentam imitar com a madeira torrefeita, aquecida em ambiente controlado para "adiantar" décadas.

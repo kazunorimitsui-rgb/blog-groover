@@ -26,6 +26,11 @@ fontes:
   url: https://www.lancaster.ac.uk/news/do-endangered-woods-make-better-guitars
 ---
 
+
+Para ouvir a diferença de tamanho, comparamos três Takamine da mesma linha: GD11, GX11 e GN11.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/B6xxA1VlHUE" title="Tamanho do violão muda o som? Takamine GD11, GX11 e GN11" loading="lazy" allowfullscreen></iframe></div>
+
 ## Violão de aço ou de nylon?
 
 O de aço soa mais alto e mais brilhante. É o violão do sertanejo, do gospel, do pop, do rock e do fingerstyle. O braço é mais fino, com cerca de 43 mm na pestana, contra 52 mm no clássico, e a tensão das cordas é bem maior. Os dois não são intercambiáveis: nunca coloque corda de aço num violão de nylon. Por dentro, o violão de aço também é construído diferente; veja [Leque em X](/leque-em-x/).

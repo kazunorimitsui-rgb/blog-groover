@@ -20,6 +20,11 @@ fontes:
   url: https://www.stewmac.com/video-and-ideas/online-resources/learn-about-guitar-bridge-and-tailpiece-installation-and-repair/tremolo-tips-staying-in-tune-with-a-twang-bar/
 ---
 
+
+Se a sua guitarra tem Floyd Rose, veja no vídeo como trocar as cordas sem desregular a ponte.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/q4AUWZ3iyoQ" title="Ponte Floyd Rose: como trocar cordas sem desregular a guitarra" loading="lazy" allowfullscreen></iframe></div>
+
 ## Os três tipos de ponte
 
 - **Ponte fixa:** a ponte é presa ao corpo e não se mexe. É a da Telecaster, da maioria das guitarras formato Les Paul e da SG.

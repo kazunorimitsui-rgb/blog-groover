@@ -20,6 +20,11 @@ fontes:
   url: https://www.lancaster.ac.uk/news/do-endangered-woods-make-better-guitars
 ---
 
+
+No vídeo abaixo comparamos, na prática, um violão de R$ 7.000 com um de R$ 1.000.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/lgAk2veftSA" title="O que muda em um violão de R$ 7000 em relação a um de R$ 1000" loading="lazy" allowfullscreen></iframe></div>
+
 ## Por que um violão custa muito mais que outro?
 
 - **Madeira.** Madeira maciça exige peças selecionadas, secas e guardadas por anos. A lâmina rende muito mais por peça e custa menos. A ordem de preço é: todo laminado, tampo maciço, todo maciço.

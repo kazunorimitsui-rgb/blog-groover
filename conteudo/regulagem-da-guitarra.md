@@ -22,6 +22,11 @@ fontes:
   url: https://www.stewmac.com/video-and-ideas/trade-secrets/how-to-set-the-height-of-your-guitar-pickups-for-optimal-tone/
 ---
 
+
+No vídeo abaixo mostramos como baixar as cordas de uma guitarra que ficou alta.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/93Q67-6_oCs" title="As cordas da sua guitarra estão altas? Veja como solucionar" loading="lazy" allowfullscreen></iframe></div>
+
 ## Sinais de que a guitarra precisa de regulagem
 
 - **Trastejamento:** a corda bate nos trastes e faz um chiado metálico. É o sinal mais claro.
