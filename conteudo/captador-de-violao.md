@@ -30,6 +30,10 @@ fontes:
 - **Microfone interno:** o som mais natural, mas o que mais microfona.
 - **Sistemas mistos:** juntam dois ou três desses, com um botão para misturar. O Rozini RE-2, por exemplo, combina piezo e captador de contato. O Yamaha Atmosfeel, do NCX3 e do NTX3, junta piezo, lâmina sob o tampo e microfone interno.
 
+Para ouvir a diferença, fizemos um teste cego com três violões Rozini de nylon: o RE-2, da própria Rozini, o Fishman Clásica III e o Fishman Clásica Blend.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/qT-cUqgsji4" title="Captador barato x Fishman: teste cego com 3 violões Rozini" loading="lazy" allowfullscreen></iframe></div>
+
 ## O que muda entre um captador barato e um caro?
 
 Os bons fabricantes publicam o ruído do pré, a duração da bateria e a impedância. Os prés genéricos quase nunca publicam. Nas revistas especializadas, há quem diga que piezo e pré baratos quase sempre soam mal, e há avaliação muito boa para captador de entrada de marca reconhecida. Ou seja: barato demais costuma decepcionar, mas não é preciso o mais caro para soar bem.
