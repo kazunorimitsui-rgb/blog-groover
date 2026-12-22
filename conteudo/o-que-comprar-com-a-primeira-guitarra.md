@@ -70,6 +70,10 @@ Se você vai tocar de pé, precisa de correia. Para tocar sentado, ela pode espe
 
 Um suporte deixa a guitarra à mão e evita que ela fique encostada na parede ou deitada no sofá. Mas depende da sua casa. Se você tem animais de estimação, cuidado: eles podem derrubar o instrumento, roer o cabo ou a própria guitarra. Nesse caso, prefira o [suporte de parede](https://www.groover.com.br/p4696012), que tende a ser mais seguro, ou guarde a guitarra dentro da bag, no armário.
 
+No vídeo abaixo comparamos os suportes de parede e de chão, e quando usar cada um.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/j-6J5etXedI" title="Parede ou chão? Guia de suportes para não detonar seu instrumento" loading="lazy" allowfullscreen></iframe></div>
+
 <figure><img src="/assets/img/suporte-parede-hercules-gsp38wb.jpg" alt="Suporte de parede Hercules GSP38WB Plus com base de madeira fixado numa parede de tijolos" loading="lazy"><figcaption>Suporte de parede: Hercules GSP38WB Plus.</figcaption></figure>
 
 ## Pode esperar: afinador
