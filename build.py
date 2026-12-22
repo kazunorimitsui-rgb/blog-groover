@@ -126,7 +126,8 @@ GA_ID = "G-E9ZVEFV2YX"  # mesmo fluxo da loja: blog e loja compartilham o cookie
 GA = """<script async src="https://www.googletagmanager.com/gtag/js?id=GA_ID"></script>
 <script>
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
-gtag('js',new Date());gtag('config','GA_ID',{content_group:'blog'});
+var _int=false;try{var _q=location.search;if(_q.indexOf('interno=1')>-1)localStorage.setItem('groover_interno','1');if(_q.indexOf('interno=0')>-1)localStorage.removeItem('groover_interno');_int=localStorage.getItem('groover_interno')==='1';}catch(e){}
+gtag('js',new Date());gtag('config','GA_ID',_int?{content_group:'blog-interno',traffic_type:'internal'}:{content_group:'blog'});
 document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a');if(!a)return;var h=a.href||'';
 if(h.indexOf('wa.me/')>-1){gtag('event','blog_clique_whatsapp',{artigo:document.title});}
 else if(h.indexOf('groover.com.br')>-1&&h.indexOf('blog.groover.com.br')<0){gtag('event','blog_clique_loja',{artigo:document.title,destino:h});}
