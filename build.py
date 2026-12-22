@@ -403,6 +403,12 @@ def main():
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(html_artigo(a, arts), encoding="utf-8")
     (destino / "index.html").write_text(html_indice(arts), encoding="utf-8")
+    # artigos.json: lido pelo Supabase (conhecimento.blog_artigo) para o CRM e as diretorias (Kazu, 22/12/2026)
+    (destino / "artigos.json").write_text(json.dumps([{
+        "slug": a["slug"], "titulo": a["titulo"], "url": f"{BASE}/{a['slug']}/", "assunto": a["assunto"],
+        "status": a["status"], "atualizado": str(a.get("atualizado") or ""), "descricao": a["descricao"],
+        "resposta_curta": a.get("resposta_curta") or "", "faq": a.get("faq") or [],
+        "texto": texto_puro(a["corpo"])[:20000]} for a in arts], ensure_ascii=False), encoding="utf-8")
     (destino / "busca.json").write_text(json.dumps([indice_busca(a) for a in arts], ensure_ascii=False), encoding="utf-8")
 
     urls = ([BASE + "/"] + [f"{BASE}/{h['slug']}/" for h in hubs if any(a["assunto"] == h["nome"] and a["status"] == "publicado" for a in arts)]
