@@ -3,8 +3,8 @@ titulo: 'Regulagem da guitarra: quando fazer e o que inclui'
 slug: regulagem-da-guitarra
 descricao: Trastejamento, guitarra que não afina e cordas altas são sinais de que é hora de regular. Veja o que a regulagem inclui, as medidas que usamos na bancada e como mexer no tensor sem estragar o braço.
 assunto: Guitarra
-status: revisao
-atualizado: '2026-12-10'
+status: publicado
+atualizado: 2026-12-23
 resposta_curta: A guitarra precisa de regulagem quando começa a trastejar, não segura a afinação mesmo com corda nova ou fica com as cordas altas e desconfortáveis. Não existe prazo fixo, porque umidade e temperatura mexem na madeira; como referência, a Fender sugere uma revisão a cada seis meses. A regulagem inclui tensor, altura das cordas, oitavas, altura dos captadores, trastes e limpeza.
 faq:
 - p: De quanto em quanto tempo regular a guitarra?
