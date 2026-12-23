@@ -43,7 +43,7 @@ A Savarez tem dezenas de jogos para violão de nylon, e os nomes confundem: Alli
 
 ## Um jogo Savarez são três escolhas
 
-1. **As primas** (1ª, 2ª e 3ª cordas, as de nylon puro): Tradicional, New Cristal ou Alliance.
+1. **As primas** (1ª, 2ª e 3ª cordas, as de nylon puro): Tradicional, New Cristal, Creation ou Alliance.
 2. **Os bordões** (4ª, 5ª e 6ª cordas, com fio de metal enrolado): Tradicional, Corum, Cantiga, Cantiga Premium ou HT Classic.
 3. **A tensão**: baixa, normal, alta ou mista.
 
@@ -53,15 +53,15 @@ Se você é iniciante em cordas de nylon, comece por [Cordas de violão de nylon
 
 <figure><img src="/assets/img/savarez-mapa-primas-bordoes.svg" alt="Diagrama comparando as primas Tradicional, New Cristal e Alliance, do som mais quente ao mais brilhante, e os bordões Tradicional, Corum, Cantiga e HT Classic, do mais macio ao mais firme" loading="lazy"><figcaption>Posição aproximada de cada família. O resultado final depende do violão.</figcaption></figure>
 
-## As primas: Tradicional, New Cristal e Alliance
+## As primas: Tradicional, New Cristal, Creation e Alliance
 
-**Tradicional (nylon retificado).** É a prima dos jogos 520. O nylon é retificado, isto é, lixado até a medida exata, e fica com acabamento fosco. Essa superfície áspera diminui os harmônicos agudos, e o som é descrito como quente e encorpado. Segundo a Savarez, a textura também ajuda o dedo a não escorregar.
+A letra logo depois do número diz a prima. A exceção são os jogos 520, que não têm letra de prima: eles já vêm completos, com primas e bordões tradicionais.
 
-**New Cristal (nylon claro).** É um nylon transparente e liso, não retificado, feito só para a Savarez. Fica no meio do caminho em brilho, entre a Tradicional e a Alliance. É a prima dos jogos com a letra C.
+**Tradicional (sem letra, só nos 520).** O nylon é retificado, isto é, lixado até a medida exata, e fica com acabamento fosco. Essa superfície áspera diminui os harmônicos agudos, e o som é descrito como quente e encorpado. Segundo a Savarez, a textura também ajuda o dedo a não escorregar.
 
-**Alliance (fluorocarbono).** É a prima dos jogos com a letra A. É feita de fluorocarbono, um material mais denso que o nylon. Por isso a corda é mais fina para a mesma nota, e o som é claro e brilhante, com projeção. É a escolha de quem quer agudos que "cortam". Quem acha o som pouco encorpado costuma voltar para o nylon.
+**New Cristal (letra C).** É um nylon transparente e liso, não retificado, feito só para a Savarez. Fica no meio do caminho em brilho, entre a Tradicional e a Alliance. **Alliance (letra A).** É feita de fluorocarbono, um material mais denso que o nylon. Por isso a corda é mais fina para a mesma nota, e o som é claro e brilhante, com projeção. É a escolha de quem quer agudos que "cortam". Quem acha o som pouco encorpado costuma voltar para o nylon.
 
-**Creation e Evolution (mistas).** Alguns jogos misturam as duas: 1ª e 2ª New Cristal e 3ª Alliance. A 3ª corda (sol) é a que mais sofre com som "abafado" no nylon, e a Alliance deixa essa corda mais definida.
+**Creation (letra M, mista).** Mistura as duas: 1ª e 2ª New Cristal e 3ª Alliance. A 3ª corda (sol) é a que mais sofre com som "abafado" no nylon, e a Alliance deixa essa corda mais definida.
 
 ## Os bordões: Tradicional, Corum, Cantiga e HT Classic
 

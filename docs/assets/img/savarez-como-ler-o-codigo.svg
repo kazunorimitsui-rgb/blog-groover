@@ -19,16 +19,16 @@
 <text x="48" y="358"><tspan font-weight="700">510…P</tspan>  Cantiga Premium</text>
 <text x="48" y="386"><tspan font-weight="700">520</tspan>  Tradicional</text>
 <text x="48" y="414"><tspan font-weight="700">540</tspan>  HT Classic</text>
-<text x="48" y="454" font-size="13" fill="#5b6770">No 520, as primas também são</text>
-<text x="48" y="472" font-size="13" fill="#5b6770">as tradicionais (nylon retificado).</text>
+
 <rect x="315" y="240" width="270" height="250" rx="12" fill="#fdf0e3"/>
 <text x="450" y="268" text-anchor="middle" font-weight="700" font-size="17" fill="#c9792b">1ª letra = PRIMAS (1ª a 3ª)</text>
 <text x="333" y="302"><tspan font-weight="700">C</tspan>  New Cristal (nylon claro)</text>
 <text x="333" y="330"><tspan font-weight="700">A</tspan>  Alliance (fluorocarbono)</text>
 <text x="333" y="358"><tspan font-weight="700">M</tspan>  Creation: 1ª e 2ª New Cristal,</text>
 <text x="353" y="380">3ª Alliance</text>
-<text x="333" y="420" font-size="13" fill="#5b6770">Sem letra de primas: tradicional</text>
-<text x="333" y="438" font-size="13" fill="#5b6770">(caso dos 520).</text>
+<text x="333" y="412" font-size="13" fill="#5b6770">Sem letra: Tradicional (nylon fosco).</text>
+<text x="333" y="430" font-size="13" fill="#5b6770">Só existe nos 520, que já vêm</text>
+<text x="333" y="448" font-size="13" fill="#5b6770">com primas e bordões tradicionais.</text>
 <rect x="600" y="240" width="270" height="250" rx="12" fill="#edf6ea"/>
 <text x="735" y="268" text-anchor="middle" font-weight="700" font-size="17" fill="#4d8b3d">Última letra = TENSÃO</text>
 <text x="618" y="302"><tspan font-weight="700">B</tspan>  baixa</text>
@@ -38,6 +38,7 @@
 <text x="648" y="408">bordões altos</text>
 <text x="618" y="446" font-size="13" fill="#5b6770">P no fim (510…P): Premium.</text>
 <text x="618" y="464" font-size="13" fill="#5b6770">H: bordões polidos.</text>
+<text x="618" y="482" font-size="13" fill="#5b6770">520F: 520R com a 3ª encapada.</text>
 </g>
 <text x="450" y="512" text-anchor="middle" font-size="13" fill="#5b6770">500 CJ = bordões Corum + primas New Cristal + tensão alta.   Fonte: Savarez. Ilustração: Groover.</text>
 </svg>
