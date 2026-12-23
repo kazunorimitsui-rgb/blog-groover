@@ -3,7 +3,7 @@ titulo: 'Cordas Savarez: as diferenças entre Alliance, New Cristal, Corum, Cant
 slug: cordas-savarez-diferencas
 descricao: 'Guia das cordas Savarez para violão de nylon: como ler o código (500, 510, 520, 540, A, C, R, J), a diferença entre primas Tradicional, New Cristal e Alliance e entre bordões Corum, Cantiga, HT Classic e tradicionais.'
 assunto: Violão de nylon
-miniatura: capa-savarez-codigo.png
+miniatura: capa-savarez-codigo-v2.png
 status: revisao
 atualizado: '2026-12-23'
 resposta_curta: 'Todo jogo Savarez é a soma de três escolhas: o tipo de prima (1ª a 3ª corda), o tipo de bordão (4ª a 6ª) e a tensão. O código conta tudo: o número indica os bordões (500 Corum, 510 Cantiga, 520 Tradicional, 540 HT Classic), a letra A ou C indica as primas (Alliance ou New Cristal) e a última letra indica a tensão (R normal, J alta, RJ mista). O 500CJ, por exemplo, tem bordões Corum, primas New Cristal e tensão alta.'
@@ -39,7 +39,7 @@ fontes:
 
 A Savarez tem dezenas de jogos para violão de nylon, e os nomes confundem: Alliance, New Cristal, Corum, Cantiga, Premium, cartela vermelha, cartela amarela. A boa notícia é que tudo se resume a três escolhas, e o código na embalagem conta as três.
 
-<figure><img src="/assets/img/savarez-como-ler-o-codigo.svg" alt="Diagrama: como ler o código Savarez. O número indica os bordões, a primeira letra as primas e a última letra a tensão. Exemplo 500 CJ." loading="lazy"><figcaption>O número diz os bordões, a primeira letra as primas, a última letra a tensão.</figcaption></figure>
+<figure><img src="/assets/img/savarez-como-ler-o-codigo-v2.svg" alt="Diagrama: como ler o código Savarez. O número indica os bordões, a primeira letra as primas e a última letra a tensão. Exemplo 500 CJ." loading="lazy"><figcaption>O número diz os bordões, a primeira letra as primas, a última letra a tensão.</figcaption></figure>
 
 ## Um jogo Savarez são três escolhas
 
@@ -51,7 +51,7 @@ A Savarez monta os jogos combinando essas famílias. Por isso o mesmo tipo de pr
 
 Se você é iniciante em cordas de nylon, comece por [Cordas de violão de nylon](/cordas-de-violao-de-nylon/), que explica o que são primas, bordões e tensão.
 
-<figure><img src="/assets/img/savarez-mapa-primas-bordoes.svg" alt="Diagrama comparando as primas Tradicional, New Cristal e Alliance, do som mais quente ao mais brilhante, e os bordões Tradicional, Corum, Cantiga e HT Classic, do mais macio ao mais firme" loading="lazy"><figcaption>Posição aproximada de cada família. O resultado final depende do violão.</figcaption></figure>
+<figure><img src="/assets/img/savarez-mapa-primas-bordoes-v2.svg" alt="Diagrama comparando as primas Tradicional, New Cristal e Alliance, do som mais quente ao mais brilhante, e os bordões Tradicional, Corum, Cantiga e HT Classic, do mais macio ao mais firme" loading="lazy"><figcaption>Posição aproximada de cada família. O resultado final depende do violão.</figcaption></figure>
 
 ## As primas: Tradicional, New Cristal, Creation e Alliance
 
