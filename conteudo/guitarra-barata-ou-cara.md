@@ -3,6 +3,7 @@ titulo: 'Guitarra barata ou cara: onde está a diferença de verdade'
 slug: guitarra-barata-ou-cara
 descricao: 'A diferença entre uma guitarra de entrada e uma mais cara está em cada peça, das cordas ao verniz. Veja o que muda, a partir de que faixa vale desconfiar e por que, muitas vezes, o amplificador pesa mais que a guitarra.'
 assunto: Guitarra
+miniatura: capa-guitarra-giannini-g101-preta.jpg
 status: revisao
 atualizado: '2026-12-10'
 resposta_curta: 'A diferença entre uma guitarra barata e uma cara não está numa peça só. Está em todas — cordas, tarraxas, madeira, ponte, captadores, parte elétrica e verniz —, e cada uma custa um pouco menos na mais barata. Quem tem dinheiro deve comprar a melhor que puder. Quem tem orçamento curto deve partir dele e lembrar que, muitas vezes, quem mais muda o som é o amplificador, não a guitarra.'

@@ -3,6 +3,7 @@ titulo: 'Precisa de amplificador para tocar guitarra?'
 slug: precisa-de-amplificador
 descricao: 'Precisa de algum jeito de ouvir a guitarra, e o amplificador é o mais comum. Veja qual tipo escolher para estudar em casa, quando o valvulado faz sentido, se serve para violão e por que conferir a voltagem.'
 assunto: Guitarra
+miniatura: mini-amplificador-giannini-gb5.jpg
 status: revisao
 atualizado: '2026-12-10'
 resposta_curta: 'Precisa de algum jeito de ouvir a guitarra, e o amplificador é o mais comum. Para estudar em casa, um pequeno resolve. Se o orçamento permitir, um de modelagem, com efeitos embutidos, ajuda muito quem está começando. E antes de comprar, confira a voltagem.'

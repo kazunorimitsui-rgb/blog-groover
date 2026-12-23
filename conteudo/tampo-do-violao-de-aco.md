@@ -3,6 +3,7 @@ titulo: 'Tampo do violão de aço: spruce, cedro ou mogno?'
 slug: tampo-do-violao-de-aco
 descricao: 'Do mais brilhante para o mais quente: spruce, cedro e mogno. Veja como soa cada tampo no violão de aço, os tipos de spruce e por que ser maciço importa mais que a madeira.'
 assunto: Violão de aço
+miniatura: capa-violao-tagima-tulum.jpg
 status: revisao
 atualizado: '2026-12-10'
 resposta_curta: 'Na escala do mais brilhante para o mais quente, vem primeiro o spruce, depois o cedro e por último o mogno. O spruce é claro, projeta bem e serve para quase tudo. O cedro é mais quente e aveludado. O mogno tem mais médio e um som seco e focado. Mais importante que a madeira é o tampo ser maciço.'

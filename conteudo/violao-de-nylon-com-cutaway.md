@@ -3,6 +3,7 @@ titulo: 'Violão de nylon com cutaway: vale a pena?'
 slug: violao-de-nylon-com-cutaway
 descricao: 'O cutaway é o recorte no corpo que libera as últimas casas. Veja quanto ele muda o som, para quem faz sentido, a diferença entre arredondado e pontudo e o violão de caixa fina.'
 assunto: Violão de nylon
+miniatura: capa-violao-giannini-gnf3-cutaway.jpg
 status: revisao
 atualizado: '2026-12-10'
 resposta_curta: 'Vale para quem toca muito nas casas mais agudas ou se apresenta plugado. O cutaway é o recorte no corpo, perto do braço, que libera as últimas casas. Ele muda pouco o som, e nunca vimos problema de construção ligado a ele.'

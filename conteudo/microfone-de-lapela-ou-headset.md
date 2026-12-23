@@ -3,6 +3,7 @@ titulo: 'Microfone de lapela, headset ou de mão: qual usar?'
 slug: microfone-de-lapela-ou-headset
 descricao: 'A lapela deixa as mãos livres e é discreta, mas capta ruído de roupa e microfona mais em sala grande. O headset tem menos microfonia. O de mão dá mais controle. Veja como posicionar cada um e a lapela para celular.'
 assunto: Microfones
+miniatura: capa-microfone-lapela-dylan-tm2.jpg
 status: revisao
 atualizado: '2026-12-10'
 resposta_curta: 'Lapela para quem quer as mãos livres e discrição, em vídeo, aula ou palestra. Headset para plateias grandes e apresentações com movimento, porque tem menos risco de microfonia. Microfone de mão para quem quer mais controle do som e para cantar. Para gravar vídeo no celular, a lapela sem fio que liga direto no aparelho é a mais prática.'

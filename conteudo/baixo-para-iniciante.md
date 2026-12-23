@@ -3,6 +3,7 @@ titulo: 'Baixo para iniciante: 4 ou 5 cordas e como escolher'
 slug: baixo-para-iniciante
 descricao: 'A escolha do primeiro baixo vai mais pelo estilo e pelo modelo do que pelo número de cordas. Veja quando o 4 cordas faz sentido, quando ir de 5, escala, braço e o que mais comprar junto.'
 assunto: Baixo
+miniatura: capa-baixo-tagima-tw66-butterscotch.jpg
 status: revisao
 atualizado: '2026-12-10'
 resposta_curta: 'Escolha pelo estilo que você quer tocar. Para um som mais tradicional, um Precision ou Jazz Bass de 4 cordas é o caminho comum, e a Fender recomenda começar com 4 cordas. Para estilos mais modernos e agressivos, muita gente vai de 5 cordas, que desce até o Si grave, mas tem braço mais largo e é mais pesado. Na nossa experiência, quem vai para o 5 cordas costuma estar comprando o segundo baixo.'

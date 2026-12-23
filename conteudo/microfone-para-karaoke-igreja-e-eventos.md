@@ -3,6 +3,7 @@ titulo: 'Microfone para karaokê, igreja e eventos: o que saber antes de comprar
 slug: microfone-para-karaoke-igreja-e-eventos
 descricao: 'Kit com dois microfones sem fio, receptor P10, pilha ou bateria e como evitar microfonia. Veja o que conferir na sua caixa de som antes de comprar e como usar quatro microfones juntos.'
 assunto: Microfones
+miniatura: capa-microfone-sem-fio-dylan-dc2000.jpg
 status: revisao
 atualizado: '2026-12-10'
 resposta_curta: 'Para karaokê, igreja pequena, aula e eventos, um kit com dois microfones sem fio de 2,4 GHz resolve: o receptor liga direto na entrada de microfone da caixa ou da mesa. Antes de comprar, confira se a sua caixa tem entrada P10 de microfone, porque caixa só com Bluetooth não serve. Para evitar microfonia, nunca aponte o microfone para a caixa.'

@@ -3,6 +3,7 @@ titulo: 'Cuidados com o violão: limpeza, umidade e como guardar'
 slug: cuidados-com-o-violao
 descricao: 'Limpar com o produto certo, proteger da seca e guardar longe de calor e de mudanças bruscas. Veja como limpar cada parte, os sinais de violão seco ou úmido, como guardar, o cuidado com o tensor e quando levar ao luthier.'
 assunto: Violão de nylon
+miniatura: capa-condicionador-cordas-solez.jpg
 status: revisao
 atualizado: '2026-12-10'
 resposta_curta: 'O violão pede três cuidados: limpar com o produto certo, proteger da falta de umidade e guardar longe de calor e de mudanças bruscas. A faixa ideal de umidade fica entre 45% e 55%. Vale para violão de nylon e de aço.'

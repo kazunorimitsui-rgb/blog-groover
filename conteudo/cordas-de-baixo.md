@@ -3,6 +3,7 @@ titulo: 'Cordas de baixo: calibre, níquel ou aço inox, round ou flat'
 slug: cordas-de-baixo
 descricao: 'A maioria dos baixos sai com corda .045 roundwound. Veja o que muda entre níquel e aço inox, entre corda redonda, lisa e com capa, e o que levar em conta para o 5 e o 6 cordas.'
 assunto: Baixo
+miniatura: capa-cordas-baixo-nig-n740.jpg
 status: revisao
 atualizado: '2026-12-10'
 resposta_curta: 'Os baixos que vendemos costumam vir com corda .045, e mantemos esse calibre na regulagem. A corda mais usada é a roundwound, de enrolamento redondo: brilhante e clara. A flatwound, lisa, tem som mais quente e é a preferida no baixo fretless. O aço inox soa mais brilhante e mais alto que o níquel.'

@@ -71,6 +71,8 @@ def imagem_de(a):
     capa = a.get("capa") or {}
     if capa.get("arquivo"):
         return capa["arquivo"]
+    if a.get("miniatura"):
+        return a["miniatura"]
     m = re.search(r"/assets/img/([^\"')\s]+\.(?:jpg|jpeg|png|webp))", a["corpo"])
     return m.group(1) if m else None
 

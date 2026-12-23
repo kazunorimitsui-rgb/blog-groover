@@ -3,6 +3,7 @@ titulo: 'Jacarandá da Bahia no violão: o que é, por que é cultuado e o que a
 slug: jacaranda-da-bahia-no-violao
 descricao: 'O jacarandá da Bahia é a madeira brasileira mais famosa do violão e a espécie de madeira mais protegida do mundo. Veja como diferenciar dos outros jacarandás, se soa melhor, o que a lei permite e se dá para viajar com ele.'
 assunto: Violão de nylon
+miniatura: capa-violao-rozini-rx216.jpg
 status: revisao
 atualizado: '2026-12-10'
 resposta_curta: 'O jacarandá da Bahia é a madeira brasileira mais famosa do violão. Foi o padrão de fundo e laterais dos grandes instrumentos até o fim dos anos 1960 e hoje é a espécie de madeira mais protegida do mundo. Ainda existe violão novo com ela, mas em pouquíssimos modelos.'

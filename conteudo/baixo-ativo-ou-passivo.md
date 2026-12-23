@@ -3,6 +3,7 @@ titulo: 'Baixo ativo ou passivo: qual a diferença?'
 slug: baixo-ativo-ou-passivo
 descricao: 'O baixo ativo tem um pré-amplificador com bateria, sinal mais forte e equalização que reforça e corta. O passivo não tem bateria e responde mais à pegada. Veja o que muda e o que fazer com a bateria.'
 assunto: Baixo
+miniatura: capa-baixo-ibanez-sr255e.jpg
 status: revisao
 atualizado: '2026-12-10'
 resposta_curta: 'O baixo ativo tem um pré-amplificador alimentado por bateria de 9 V: sinal mais forte, menos ruído e equalização que reforça e corta frequências. Se a bateria acaba, o som acaba, a não ser que o baixo tenha chave ativo/passivo. O passivo não tem bateria, tem menos peças para dar problema e responde mais à pegada, mas o sinal é mais fraco.'

@@ -3,6 +3,7 @@ titulo: 'Microfone dinâmico ou condensador: qual escolher?'
 slug: microfone-dinamico-ou-condensador
 descricao: 'Para cantar ao vivo, na igreja ou no karaokê, o dinâmico é o mais indicado: aguenta volume alto e dá menos microfonia. O condensador é mais sensível e detalhado, melhor para gravar. Veja também o que é cardioide e supercardioide.'
 assunto: Microfones
+miniatura: capa-microfone-santo-angelo-sas100.jpg
 status: revisao
 atualizado: '2026-12-10'
 resposta_curta: 'Para cantar ao vivo, na igreja, no bar ou no karaokê, prefira o dinâmico: é resistente, aguenta volume alto e dá menos microfonia. O condensador é mais sensível e capta mais detalhes, por isso é o preferido para gravar em casa ou em estúdio, mas no palco tende a dar mais microfonia. Para voz ao vivo, escolha um padrão direcional, cardioide ou supercardioide.'

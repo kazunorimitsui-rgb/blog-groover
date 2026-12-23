@@ -3,6 +3,7 @@ titulo: 'Microfone sem fio: 2,4 GHz, UHF ou VHF?'
 slug: microfone-sem-fio-2-4-ghz-ou-uhf
 descricao: 'O microfone sem fio de 2,4 GHz é o mais simples para casa, karaokê e pequenos eventos. O UHF é a faixa dos sistemas profissionais. Veja alcance, interferência, pilha ou bateria e o cuidado com a homologação da Anatel.'
 assunto: Microfones
+miniatura: capa-microfone-sem-fio-dylan-dc3000.jpg
 status: revisao
 atualizado: '2026-12-10'
 resposta_curta: 'Para casa, karaokê, sala de aula e pequenos eventos, um sistema digital de 2,4 GHz resolve e é o mais simples: liga na caixa e funciona. Ele divide a faixa com o Wi-Fi e o Bluetooth e funciona melhor com o microfone à vista do receptor. Para palco, igreja grande e muitos microfones ao mesmo tempo, os sistemas UHF profissionais são mais indicados. Em qualquer caso, compre microfone homologado pela Anatel.'

@@ -3,6 +3,7 @@ titulo: 'Qual a diferença entre um violão barato e um caro?'
 slug: violao-barato-ou-caro
 descricao: 'A maior diferença está no tampo: maciço ou laminado. Depois vêm tarraxas, cordas, acabamento e mão de obra. Veja o que muda no som, a partir de quanto a diferença fica pequena e qual violão comprar para começar.'
 assunto: Violão de nylon
+miniatura: capa-violao-carvalho-cg2.jpg
 status: revisao
 atualizado: '2026-12-10'
 resposta_curta: 'A maior diferença está no tampo: maciço ou laminado. Depois vêm as tarraxas, as cordas, o acabamento e a mão de obra. Para quem está começando, a diferença quase não aparece. Para quem vai estudar a sério, um violão melhor ajuda a evoluir mais rápido.'

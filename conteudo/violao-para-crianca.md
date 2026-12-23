@@ -3,6 +3,7 @@ titulo: 'Violão para criança: qual tamanho comprar?'
 slug: violao-para-crianca
 descricao: 'Escolha pelo corpo da criança, não pela idade, e fuja do violão infantil de brinquedo. Veja os tamanhos 1/4, 1/2, 3/4 e 7/8, o teste do braço, nylon ou aço e quando o ukulele é melhor.'
 assunto: Violão de nylon
+miniatura: capa-violao-rozini-rx205-3-4.jpg
 status: revisao
 atualizado: '2026-12-10'
 resposta_curta: 'Escolha pelo corpo da criança, não pela idade: com a mão esquerda na primeira casa, o braço dela deve ficar levemente dobrado. E fuja do violão infantil de brinquedo. É melhor a criança começar com um instrumento sério, mesmo que um pouco grande, do que com um que não afina.'
