@@ -4,8 +4,8 @@ slug: precisa-de-amplificador
 descricao: 'Precisa de algum jeito de ouvir a guitarra, e o amplificador é o mais comum. Veja qual tipo escolher para estudar em casa, quando o valvulado faz sentido, se serve para violão e por que conferir a voltagem.'
 assunto: Guitarra
 miniatura: mini-amplificador-giannini-gb5.jpg
-status: revisao
-atualizado: '2026-12-10'
+status: publicado
+atualizado: 2026-12-23
 resposta_curta: 'Precisa de algum jeito de ouvir a guitarra, e o amplificador é o mais comum. Para estudar em casa, um pequeno resolve. Se o orçamento permitir, um de modelagem, com efeitos embutidos, ajuda muito quem está começando. E antes de comprar, confira a voltagem.'
 faq:
 - p: 'Amplificador com Bluetooth vale a pena?'
@@ -29,7 +29,7 @@ Depende do quanto você pode gastar.
 
 - **Mini amplificador:** barato e pequeno. Os mais simples já têm Bluetooth, e dá para tocar junto com uma backing track do celular ou ouvir música. O timbre e a potência são limitados, mas serve bem para o primeiro ano de estudo. Exemplo: o [Giannini GB-5 Bulldog](https://www.groover.com.br/p9052637), recarregável e com saída de fone.
 - **Amplificador de modelagem:** traz vários timbres e efeitos dentro do próprio amplificador. Não substitui todos os recursos de um pedal ou de uma pedaleira, mas a maioria já soa bem e é um ótimo caminho para quem quer experimentar. Alguns têm os efeitos controlados por aplicativo no celular.
-- **Amplificador transistorizado comum:** simples, resistente e sem manutenção. Procure um com saída para fone de ouvido.
+- **Amplificador transistorizado comum:** simples, resistente e sem manutenção. Procure um com saída para fone de ouvido. Exemplos: o [Borne F60](https://www.groover.com.br/p9128381) e o [Borne G30](https://www.groover.com.br/p9266230).
 
 E vale saber: um amplificador bom faz até uma guitarra simples soar muito bem. Explicamos isso em [Guitarra barata ou cara](/guitarra-barata-ou-cara/).
 
