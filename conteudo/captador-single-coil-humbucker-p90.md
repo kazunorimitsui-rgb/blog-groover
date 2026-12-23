@@ -3,8 +3,8 @@ titulo: 'Captador de guitarra: single coil, humbucker ou P-90?'
 slug: captador-single-coil-humbucker-p90
 descricao: Single coil soa brilhante e capta ruído; humbucker é mais encorpado e silencioso; P-90 fica no meio. Veja qual combina com o seu estilo e quando vale trocar o captador.
 assunto: Guitarra
-status: revisao
-atualizado: '2026-12-09'
+status: publicado
+atualizado: '2026-12-23'
 resposta_curta: O single coil tem uma bobina só, soa brilhante e definido e capta um ruído da rede elétrica, o chamado *hum*. O humbucker tem duas bobinas que cancelam esse ruído e soa mais encorpado, com mais peso para distorção. O P-90 também é de bobina simples, mais encorpado que o single da Strato. Qual escolher depende do estilo de música que você quer tocar.
 faq:
 - p: Single coil serve para rock pesado?
@@ -82,7 +82,7 @@ O som é mais encorpado, com mais graves e menos agudo que o single, e com mais 
 
 O P-90 também é um captador de bobina simples, criado pela Gibson nos anos 1940. É mais encorpado que o single da Strato e tem mais agudo que o humbucker. Também capta ruído, como o single.
 
-É um captador de nicho, para quem procura exatamente esse som. Hoje a Groover não tem guitarras com P-90.
+É um captador de nicho, para quem procura exatamente esse som.
 
 ## Captador ativo
 
