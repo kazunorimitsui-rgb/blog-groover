@@ -59,9 +59,11 @@ A letra logo depois do número diz a prima. A exceção são os jogos 520, que n
 
 **Tradicional (sem letra, só nos 520).** O nylon é retificado, isto é, lixado até a medida exata, e fica com acabamento fosco. Essa superfície áspera diminui os harmônicos agudos, e o som é descrito como quente e encorpado. Segundo a Savarez, a textura também ajuda o dedo a não escorregar.
 
-**New Cristal (letra C).** É um nylon transparente e liso, não retificado, feito só para a Savarez. Fica no meio do caminho em brilho, entre a Tradicional e a Alliance. **Alliance (letra A).** É feita de fluorocarbono, um material mais denso que o nylon. Por isso a corda é mais fina para a mesma nota, e o som é claro e brilhante, com projeção. É a escolha de quem quer agudos que "cortam". Quem acha o som pouco encorpado costuma voltar para o nylon.
+**New Cristal (letra C).** É um nylon transparente e liso, não retificado, feito só para a Savarez. Fica no meio do caminho em brilho, entre a Tradicional e a Alliance.
 
 **Creation (letra M, mista).** Mistura as duas: 1ª e 2ª New Cristal e 3ª Alliance. A 3ª corda (sol) é a que mais sofre com som "abafado" no nylon, e a Alliance deixa essa corda mais definida.
+
+**Alliance (letra A).** É feita de fluorocarbono, um material mais denso que o nylon. Por isso a corda é mais fina para a mesma nota, e o som é claro e brilhante, com projeção. É a escolha de quem quer agudos que "cortam". Quem acha o som pouco encorpado costuma voltar para o nylon.
 
 ## Os bordões: Tradicional, Corum, Cantiga e HT Classic
 
