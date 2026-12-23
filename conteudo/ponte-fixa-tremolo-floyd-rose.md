@@ -45,6 +45,10 @@ A troca de cordas também é muito mais rápida na ponte fixa do que no tremolo.
 
 Se você quer tocar no estilo de guitarristas virtuosos que exploram muito a alavanca, como Steve Vai e Joe Satriani, não tem jeito: vai precisar de uma ponte com alavanca, e provavelmente de uma Floyd Rose. Se o que você quer tocar não pede alavanca, a ponte fixa é a escolha certa.
 
+Um exemplo de guitarra com Floyd Rose é a Tagima Nyxx F, que também tem trastes de inox.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/nTOCHPDRsNk" title="Tagima Nyxx F com Floyd Rose e trastes de inox" loading="lazy" allowfullscreen></iframe></div>
+
 ## Guitarra com alavanca desafina?
 
 Pode desafinar, mas não dá para generalizar. Depende do modelo e da marca da ponte, e também de como você usa: quem usa a alavanca com força, de forma agressiva, tende a desafinar mais.

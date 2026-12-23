@@ -51,6 +51,8 @@ Os sistemas de 2,4 GHz usam a mesma faixa do Wi-Fi e do Bluetooth e funcionam me
 
 No vídeo de teste dos kits Dylan, medimos o atraso entre a palma perto do microfone e o som saindo da caixa: cerca de 22 milissegundos. Para falar e para cantar em karaokê, é pouco.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/DpDWgq_9zLA" title="Microfone sem fio para igreja ou karaokê? Testei o Dylan DC-2000 e o DC-3000" loading="lazy" allowfullscreen></iframe></div>
+
 ## Exemplos na Groover
 
 - [Dylan DC-2000](https://www.groover.com.br/p9216265): kit com dois microfones, bateria recarregável (até 38 horas, segundo a Dylan; carga de cerca de 4 horas pela USB-C). Bom para casa, karaokê, festa e live.

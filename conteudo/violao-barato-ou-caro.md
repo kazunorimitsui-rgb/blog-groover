@@ -61,6 +61,10 @@ O tampo pesa mais que tudo. A madeira maciça transmite melhor a vibração, e p
 
 O fundo e as laterais pesam bem menos. Num teste cego publicado em 2018, 52 violonistas tocaram violões iguais que só mudavam a madeira do fundo e das laterais, de jacarandá da Bahia a madeiras comuns. As notas ficaram parecidas, e eles não distinguiram os violões com segurança. Veja [Jacarandá da Bahia no violão](/jacaranda-da-bahia-no-violao/).
 
+Neste vídeo comparamos dois Crafter com cerca de R$ 1.000 de diferença de preço. Escute com fone e tire a sua conclusão.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/l5cG0wH6G2k" title="Crafter DE-7/N vs D-18CE: R$ 1.000 de diferença dá pra ouvir?" loading="lazy" allowfullscreen></iframe></div>
+
 ## A partir de quanto a diferença fica pequena?
 
 Na nossa opinião, em dezembro de 2026, a partir de uns R$ 3 mil, dependendo da marca. Até aí, o tampo maciço faz muita diferença. Acima disso, boa parte do preço vai para:

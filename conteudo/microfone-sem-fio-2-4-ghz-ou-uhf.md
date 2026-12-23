@@ -31,6 +31,10 @@ O sistema digital de 2,4 GHz é o que mais aparece nos kits para uso doméstico,
 - **Liga e funciona.** Nos kits mais comuns, o receptor tem plugue P10 e vai direto na entrada de microfone da caixa de som. Caixa só com Bluetooth não serve.
 - **Digital**, com atraso muito pequeno. Nos bons sistemas digitais, a Shure fala em menos de 5 milissegundos, imperceptível para a maioria das pessoas.
 
+No nosso teste da palma com dois kits de 2,4 GHz, o atraso ficou em cerca de 22 milissegundos.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/rsgDl6pBxtw" title="Microfone sem fio tem atraso? Testei com palmas" loading="lazy" allowfullscreen></iframe></div>
+
 O cuidado: 2,4 GHz é a mesma faixa do Wi-Fi e do Bluetooth. O sistema precisa trocar de frequência sozinho para fugir da interferência. E como a onda é curta, ele funciona melhor com o microfone à vista do receptor, sem parede ou muita gente no meio.
 
 ## UHF: a faixa dos sistemas profissionais
