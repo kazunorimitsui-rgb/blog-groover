@@ -59,7 +59,7 @@ O tampo quase sempre é feito de duas metades da mesma peça, abertas como um li
 
 <figure><img src="/assets/img/luthier-leque-do-tampo.jpg" alt="Tampo de violão clássico com o leque colado" loading="lazy"><figcaption>O leque: varetas coladas por dentro do tampo.</figcaption></figure>
 
-As seis cordas de nylon puxam o tampo com cerca de 40 kg; numa corda de tensão alta da D'Addario, a soma passa de 39 kg. O leque, as varetas coladas por dentro do tampo, precisa aguentar essa força por décadas sem estufar e, ao mesmo tempo, deixar o tampo vibrar. Os luthiers partem do sistema de Antonio de Torres, de sete varetas em leque, e cada um tem o seu "tempero". Na Carvalho, há uma trava extra entre a boca e o cavalete, região onde o tampo costuma estufar. Veja [Leque em X](/leque-em-x/), sobre o violão de aço.
+As seis cordas de nylon puxam o tampo com cerca de 40 kg; numa corda de tensão alta da D'Addario, a soma passa de 39 kg. O leque, as varetas coladas por dentro do tampo, precisa aguentar essa força por décadas sem estufar e, ao mesmo tempo, deixar o tampo vibrar. Os luthiers partem do sistema de Antonio de Torres, de sete varetas em leque, e cada um tem o seu "tempero". Na Carvalho, há uma trava extra entre a boca e o cavalete, região onde o tampo costuma estufar. No violão de 7 cordas, segundo o Samuel, o leque segue o mesmo desenho do 6 cordas, com varetas um pouco mais grossas para ficar mais reforçado. Veja [Leque em X](/leque-em-x/), sobre o violão de aço.
 
 ### Fundo e laterais: maciço ou laminado
 
