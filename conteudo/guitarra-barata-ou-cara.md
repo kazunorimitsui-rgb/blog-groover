@@ -17,6 +17,8 @@ faq:
 - p: 'Captador de cerâmica é pior que de alnico?'
   r: 'Não por si só. O ímã de cerâmica tende a soar mais brilhante e o de alnico, mais quente. Ele aparece mais nas guitarras baratas, mas o que pesa no resultado é como o captador é construído.'
 fontes:
+- titulo: Tagima, madeiras brasileiras (pau-marfim no braço)
+  url: https://tagimaguitars.com/pages/details
 - titulo: Seymour Duncan, ímãs de alnico e cerâmica
   url: https://www.seymourduncan.com/blog/latest-updates/ceramic-vs-alnico-magnets
 - titulo: Guitar World, o verniz nitro faz diferença?
@@ -43,7 +45,7 @@ Nas guitarras baratas, as tarraxas usam ligas metálicas mais baratas e um mecan
 
 As guitarras mais baratas usam madeiras abundantes, muitas vezes locais, e secagem artificial, mais rápida. Secar a madeira por mais tempo custa caro, porque é estoque parado. Nas mais caras também há mais seleção: braço com veio reto, por exemplo, sai de uma escolha mais criteriosa da peça.
 
-- **Braço:** o maple (bordo) é a referência, mas vem do hemisfério norte e é caro aqui. Algumas guitarras nacionais usam pau-marfim, uma madeira brasileira que funciona muito bem no braço e é um pouco mais pesada que o maple. [Pendência: confirmar com a ficha do fabricante quais modelos nacionais usam pau-marfim.]
+- **Braço:** o maple (bordo) é a referência, mas vem do hemisfério norte e é caro aqui. Algumas guitarras feitas no Brasil usam pau-marfim, uma madeira brasileira densa e estável que funciona muito bem no braço. É mais pesada que o maple e mais dura de trabalhar. A Tagima, por exemplo, usa pau-marfim no braço de toda a linha feita à mão no Brasil e das guitarras de assinatura, como a [Grace 70](https://www.groover.com.br/p8786959) e a [True Range](https://www.groover.com.br/p8733155).
 - **Escala:** o jacarandá-da-bahia tem o comércio restrito, e o ébano é caro e quase não aparece em guitarras de preço acessível. O que mais se vê é maple, pau-ferro (também chamado de jacarandá-boliviano) e roxinho escurecido.
 
 ### Ponte
