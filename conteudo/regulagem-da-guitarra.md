@@ -74,7 +74,7 @@ A altura das cordas é medida entre a parte de baixo da corda e o topo do traste
 
 Pode, se entender como funciona. Os cuidados:
 
-1. **Encaixe bem a chave.** Normalmente é uma chave Allen (sextavada), que vem com a guitarra. Tenha certeza de que ela está perfeitamente encaixada antes de girar. Muitos iniciantes não têm essa noção e acabam espanando a porca do tensor. Aí se perde a possibilidade de regular e, no pior caso, o braço da guitarra ou do baixo. Acontece com frequência.
+1. **Encaixe bem a chave.** Normalmente é uma chave Allen (sextavada), que vem com a guitarra. Tenha certeza de que ela está perfeitamente encaixada antes de girar. Muitos iniciantes não têm essa noção e acabam espanando a porca do tensor. Aí se perde a possibilidade de regular e, no pior caso, o braço da guitarra ou do baixo. Acontece com frequência. Se perder a chave original, compre uma de medida exatamente igual. Cuidado: existem chaves em polegada e em milímetro, e essa pequena diferença basta para espanar a porca do tensor.
 2. **Não force.** Os tensores atuais costumam ser de ação dupla: giram para os dois lados, deixando o braço mais curvo para um lado ou para o outro. Mas têm limite, e forçar depois dele é como se quebra a peça.
 3. **Gire pouco de cada vez.** Em geral, no máximo 1/8 de volta por vez.
 4. **Afrouxe as cordas para ajustar, depois afine e confira.** Acerte o braço com as cordas frouxas, volte à afinação e confira com a guitarra na posição de tocar. O braço pode ficar reto ou com um arco leve, conforme o gosto.
