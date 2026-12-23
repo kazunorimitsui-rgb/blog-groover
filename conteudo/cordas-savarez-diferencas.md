@@ -4,7 +4,7 @@ slug: cordas-savarez-diferencas
 descricao: 'Guia das cordas Savarez para violão de nylon: como ler o código (500, 510, 520, 540, A, C, R, J), a diferença entre primas Tradicional, New Cristal e Alliance e entre bordões Corum, Cantiga, HT Classic e tradicionais.'
 assunto: Violão de nylon
 miniatura: capa-savarez-codigo-v2.png
-status: revisao
+status: publicado
 atualizado: '2026-12-23'
 resposta_curta: 'Todo jogo Savarez é a soma de três escolhas: o tipo de prima (1ª a 3ª corda), o tipo de bordão (4ª a 6ª) e a tensão. O código conta tudo: o número indica os bordões (500 Corum, 510 Cantiga, 520 Tradicional, 540 HT Classic), a letra A ou C indica as primas (Alliance ou New Cristal) e a última letra indica a tensão (R normal, J alta, RJ mista). O 500CJ, por exemplo, tem bordões Corum, primas New Cristal e tensão alta.'
 faq:
