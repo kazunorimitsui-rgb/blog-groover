@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="Open Sans, Arial, sans-serif">
+<rect width="900" height="520" fill="#ffffff"/>
+<text x="450" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#1d2b36">Como ler o código de um jogo Savarez</text>
+<text x="450" y="74" text-anchor="middle" font-size="16" fill="#5b6770">Exemplo: 500 CJ</text>
+<g font-weight="700" text-anchor="middle">
+<rect x="210" y="100" width="190" height="96" rx="14" fill="#e8f1f8" stroke="#2f6f9f" stroke-width="3"/>
+<text x="305" y="166" font-size="54" fill="#2f6f9f">500</text>
+<rect x="420" y="100" width="120" height="96" rx="14" fill="#fdf0e3" stroke="#c9792b" stroke-width="3"/>
+<text x="480" y="166" font-size="54" fill="#c9792b">C</text>
+<rect x="560" y="100" width="120" height="96" rx="14" fill="#edf6ea" stroke="#4d8b3d" stroke-width="3"/>
+<text x="620" y="166" font-size="54" fill="#4d8b3d">J</text>
+</g>
+<g stroke-width="3" fill="none"><path d="M305 196 V236" stroke="#2f6f9f"/><path d="M480 196 V236" stroke="#c9792b"/><path d="M620 196 V236" stroke="#4d8b3d"/></g>
+<g font-size="15" fill="#1d2b36">
+<rect x="30" y="240" width="270" height="250" rx="12" fill="#e8f1f8"/>
+<text x="165" y="268" text-anchor="middle" font-weight="700" font-size="17" fill="#2f6f9f">Número = BORDÕES (4ª a 6ª)</text>
+<text x="48" y="302"><tspan font-weight="700">500</tspan>  Corum</text>
+<text x="48" y="330"><tspan font-weight="700">510</tspan>  Cantiga</text>
+<text x="48" y="358"><tspan font-weight="700">510…P</tspan>  Cantiga Premium</text>
+<text x="48" y="386"><tspan font-weight="700">520</tspan>  Tradicional</text>
+<text x="48" y="414"><tspan font-weight="700">540</tspan>  HT Classic</text>
+<text x="48" y="454" font-size="13" fill="#5b6770">No 520, as primas também são</text>
+<text x="48" y="472" font-size="13" fill="#5b6770">as tradicionais (nylon retificado).</text>
+<rect x="315" y="240" width="270" height="250" rx="12" fill="#fdf0e3"/>
+<text x="450" y="268" text-anchor="middle" font-weight="700" font-size="17" fill="#c9792b">1ª letra = PRIMAS (1ª a 3ª)</text>
+<text x="333" y="302"><tspan font-weight="700">C</tspan>  New Cristal (nylon claro)</text>
+<text x="333" y="330"><tspan font-weight="700">A</tspan>  Alliance (fluorocarbono)</text>
+<text x="333" y="358"><tspan font-weight="700">M</tspan>  Creation: 1ª e 2ª New Cristal,</text>
+<text x="353" y="380">3ª Alliance</text>
+<text x="333" y="420" font-size="13" fill="#5b6770">Sem letra de primas: tradicional</text>
+<text x="333" y="438" font-size="13" fill="#5b6770">(caso dos 520).</text>
+<rect x="600" y="240" width="270" height="250" rx="12" fill="#edf6ea"/>
+<text x="735" y="268" text-anchor="middle" font-weight="700" font-size="17" fill="#4d8b3d">Última letra = TENSÃO</text>
+<text x="618" y="302"><tspan font-weight="700">B</tspan>  baixa</text>
+<text x="618" y="330"><tspan font-weight="700">R</tspan>  normal</text>
+<text x="618" y="358"><tspan font-weight="700">J</tspan>  alta</text>
+<text x="618" y="386"><tspan font-weight="700">RJ</tspan>  mista: primas normais,</text>
+<text x="648" y="408">bordões altos</text>
+<text x="618" y="446" font-size="13" fill="#5b6770">P no fim (510…P): Premium.</text>
+<text x="618" y="464" font-size="13" fill="#5b6770">H: bordões polidos.</text>
+</g>
+<text x="450" y="512" text-anchor="middle" font-size="13" fill="#5b6770">500 CJ = bordões Corum + primas New Cristal + tensão alta.   Fonte: Savarez. Ilustração: Groover.</text>
+</svg>
