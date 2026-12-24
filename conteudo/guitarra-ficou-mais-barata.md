@@ -1,0 +1,103 @@
+---
+titulo: 'A guitarra ficou mais barata? O que os números mostram'
+slug: guitarra-ficou-mais-barata
+descricao: Desde 2020, a importação de guitarras quase quintuplicou, o imposto caiu e o preço da Fender ficou parado enquanto a inflação subia 43%. Veja os números e o que isso muda para quem vai comprar.
+assunto: Guitarra
+status: revisao
+atualizado: '2026-12-24'
+miniatura: capa-guitarras-importadas.jpg
+resposta_curta: Ficou, mas não do jeito que muita gente imagina. Desde 2020, a importação de guitarras quase quintuplicou, com quase tudo vindo da China; o imposto de importação caiu; e o preço de modelos conhecidos ficou parado em reais enquanto a inflação subia 43%. Na prática, a guitarra pesa menos no bolso. Em dólar, porém, o preço de uma Fender mexicana não caiu.
+faq:
+- p: A Fender ficou mais barata no Brasil?
+  r: Em reais corrigidos pela inflação, sim. A Fender Player Stratocaster custava cerca de R$ 7.550 à vista em setembro de 2020 e a Player II custa cerca de R$ 7.830 em 2026. Com 43% de inflação no meio, ficou uns 28% mais barata na prática. Em dólar, ficou estável, perto de US$ 1.400.
+- p: Por que entram tantas guitarras chinesas?
+  r: Porque elas são baratas de produzir e importar. Em 2026, o valor médio declarado de uma guitarra importada da China foi de cerca de US$ 57, praticamente o mesmo desde 2017. O que cresceu foi a quantidade e o número de marcas.
+- p: Guitarra barata de hoje é melhor que a dos anos 80?
+  r: Na nossa experiência, sim. Hoje há muito mais opção de marca e de modelo, e a qualidade das guitarras de entrada é melhor do que a das guitarras baratas daquela época, quando havia poucas marcas nacionais e pouca opção de entrada.
+- p: Vale esperar o preço cair mais?
+  r: Não dá para prever. O imposto de importação das guitarras elétricas continua em 16,2%, e o preço depende muito do dólar. Para quem quer começar, o mais importante é escolher bem e receber a guitarra regulada.
+fontes:
+- titulo: Comex Stat (MDIC), importações por NCM, ano e país
+  url: https://comexstat.mdic.gov.br/
+- titulo: Banco Central, séries de dólar (3698) e IPCA (433)
+  url: https://www3.bcb.gov.br/sgspub/
+- titulo: Música & Mercado, Fender abrirá novos distribuidores e importação direta para lojistas (2020)
+  url: https://musicaemercado.org/fender-abrira-novos-distribuidores-e-importacao-direta-para-lojistas/
+- titulo: Guitarload, Fender muda modelo de importação no Brasil (2020)
+  url: https://guitarload.com.br/2020/09/03/fender-importacao-precos-mudanca/
+- titulo: Música & Mercado, imposto de importação de violões reduzido de 18% para 5% (2021)
+  url: https://musicaemercado.org/impostos-reduzidos-violao-violino-e-outros-instrumentos-terao-impostos-de-importacao-reduzidos/
+- titulo: ANAFIMA, Resolução Gecex 926 (2026)
+  url: https://anafima.com.br/tarifa-zero-instrumentos-musicais
+- titulo: Royal Music, Quem Somos
+  url: https://www.royalmusic.com.br/quem-somos/
+- titulo: Fender Newsroom, lançamento da Player Series (2018)
+  url: https://www.fender.com/newsroom/271891-fender-introduces-new-player-series-electric-guitars-for-aspiring-artists-players-ready-to-elevate-their-sound/
+---
+
+A guitarra ficou mais barata no Brasil, mas por motivos diferentes do que se costuma ouvir. Três coisas aconteceram ao mesmo tempo desde 2020:
+- entrou muito mais guitarra importada barata;
+- o imposto de importação caiu;
+- o preço de modelos conhecidos ficou parado em reais enquanto a inflação subia.
+
+O resultado é que hoje uma guitarra pesa menos no bolso do que pesava. Mas, olhando em dólar, nem tudo caiu.
+
+## Quantas guitarras entram no Brasil?
+
+Os dados oficiais de importação do governo mostram o tamanho da mudança. Em 2020, o Brasil importou cerca de 45 mil guitarras e contrabaixos elétricos. Em 2026, só de janeiro a novembro, foram 213 mil: quase cinco vezes mais.
+
+<figure><img src="/assets/img/guitarras-importadas-unidades.svg" alt="Gráfico de barras com as guitarras e contrabaixos elétricos importados pelo Brasil de 2017 a 2026: 45 mil em 2020 e 213 mil de janeiro a novembro de 2026" loading="lazy"><figcaption>Guitarras e contrabaixos elétricos importados pelo Brasil. Fonte: Comex Stat/MDIC, NCM 9207.90.10.</figcaption></figure>
+
+Cerca de 9 em cada 10 vêm da China. E o valor médio declarado de cada uma ficou parado: por volta de US$ 57 em 2026, praticamente o mesmo de 2017. Ou seja, importar uma guitarra não ficou mais barato. O que mudou foi a quantidade de guitarras e de marcas disputando o mesmo cliente.
+
+Isso aparece no dia a dia do mercado:
+- importações independentes e marcas novas;
+- marcas conhecidas ampliando a linha de entrada;
+- importadores e lojistas criando marcas próprias.
+
+Com mais oferta, o preço das guitarras de entrada ficou mais disputado.
+
+## O imposto de importação caiu
+
+Em abril de 2021, o governo reduziu o imposto de importação dos violões e outros instrumentos acústicos de corda de 18% para 5%. Pouco depois, um corte geral de 10% nas tarifas levou o imposto das guitarras e baixos elétricos de 18% para 16,2%.
+
+Em junho de 2026, a Resolução Gecex 926 zerou o imposto de importação dos violões a partir de outubro de 2026. A associação do setor (ANAFIMA) alerta que uma exceção antiga pode manter os 5%. Para as guitarras elétricas, nada mudou: seguem em 16,2%.
+
+## O que mudou na distribuição
+
+Em setembro de 2020, a Fender encerrou o contrato de distribuição exclusiva que tinha no Brasil e passou a trabalhar com vários importadores, que vendem tanto para lojas quanto direto ao consumidor. Na época, a imprensa do setor previu queda de preço de pelo menos 25% para o consumidor.
+
+Hoje esse modelo é comum: importadores oficiais de marcas como Fender e Gibson também têm loja própria e vendem direto ao músico. Ouvimos no mercado relatos de quem saiu perdendo nessa virada:
+- lojistas que tinham comprado estoque do distribuidor e depois viram o próprio distribuidor vender direto, com preço bem menor;
+- clientes que tinham pago caro numa guitarra importada premium e viram o preço cair logo depois.
+
+## A Fender ficou mais barata?
+
+Acompanhamos o preço à vista de um modelo bem conhecido, a Fender Player Stratocaster mexicana, no site de um dos importadores oficiais:
+- em setembro de 2020, cerca de R$ 7.550;
+- em 2026, já na versão Player II, cerca de R$ 7.830.
+
+Em reais, o preço ficou praticamente parado. Mas a inflação no período foi de 43%. Corrigido pela inflação, é como se a guitarra tivesse ficado uns 28% mais barata.
+
+<figure><img src="/assets/img/fender-player-strat-preco.svg" alt="Gráfico de linhas com o preço à vista da Fender Player Stratocaster no Brasil de 2020 a 2026: preço da época por volta de R$ 7,5 mil e, corrigido pela inflação, caindo de R$ 10,8 mil para R$ 7,8 mil" loading="lazy"><figcaption>Fender Player Stratocaster (México), preço à vista no Brasil. Fontes: site do importador (cópias do Internet Archive), IPCA/IBGE via Banco Central.</figcaption></figure>
+
+Em dólar, a história é outra. Convertido pela cotação de cada época, o preço ficou estável, perto de US$ 1.400. O que mudou foi a comparação com os Estados Unidos: lá, a Player Stratocaster foi lançada em 2018 a US$ 649,99, e a Player II custa US$ 849,99 em 2026. A diferença entre o preço daqui e o de lá diminuiu.
+
+## E as guitarras nacionais?
+
+Comparamos o preço de compra de um fabricante nacional entre 2022 e 2026, já descontada a inflação:
+- os modelos que ele importa ficaram de 17% a 36% mais baratos;
+- os que ele fabrica no Brasil mantiveram o preço real.
+
+Ou seja, nessa amostra o produto nacional não baixou de preço. A distância para o importado barato é que aumentou. Na nossa leitura, essa pressão chega também aos fabricantes nacionais de luthieria e custom shop, que disputam o mesmo músico.
+
+## Comprar guitarra hoje é mais fácil?
+
+É, e a palavra importante aqui é "relativamente". Comparado com os anos 80, começar a tocar guitarra hoje é muito mais acessível:
+- naquela época havia poucas marcas nacionais e pouca opção de entrada, e os instrumentos eram mais caros;
+- hoje há muita opção de marca e de modelo;
+- a qualidade das guitarras de entrada é melhor do que a das guitarras baratas daquele tempo.
+
+O cuidado é que, com tanta opção, a diferença entre uma guitarra boa e uma ruim nem sempre aparece na foto. Braço, trastes e ponte contam mais do que a marca. E uma guitarra de entrada bem regulada toca muito melhor do que uma mal ajustada. Veja [Guitarra barata ou cara: onde está a diferença de verdade](/guitarra-barata-ou-cara/) e [Regulagem da guitarra: quando fazer e o que inclui](/regulagem-da-guitarra/).
+
+Na Groover, todas as guitarras passam por inspeção e regulagem antes do envio.
