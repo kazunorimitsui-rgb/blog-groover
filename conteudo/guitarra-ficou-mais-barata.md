@@ -21,6 +21,10 @@ fontes:
   url: https://comexstat.mdic.gov.br/
 - titulo: Banco Central, séries de dólar (3698) e IPCA (433)
   url: https://www3.bcb.gov.br/sgspub/
+- titulo: Banco Central, comprometimento de renda das famílias com o serviço da dívida (série 29034)
+  url: https://dadosabertos.bcb.gov.br/dataset/29034-comprometimento-de-renda-das-familias-com-o-servico-da-divida-com-o-sistema-financeiro-nacion
+- titulo: IBGE, PNAD Contínua, rendimento médio real (tabela 5436)
+  url: https://sidra.ibge.gov.br/tabela/5436
 - titulo: Música & Mercado, Fender abrirá novos distribuidores e importação direta para lojistas (2020)
   url: https://musicaemercado.org/fender-abrira-novos-distribuidores-e-importacao-direta-para-lojistas/
 - titulo: Guitarload, Fender muda modelo de importação no Brasil (2020)
@@ -124,6 +128,16 @@ Comparamos o preço de compra de um fabricante nacional entre 2022 e 2026, já d
 - os que ele fabrica no Brasil mantiveram o preço real.
 
 Ou seja, nessa amostra o produto nacional não baixou de preço. A distância para o importado barato é que aumentou. Na nossa leitura, essa pressão chega também aos fabricantes nacionais de luthieria e custom shop, que disputam o mesmo músico.
+
+## Mais barata não quer dizer mais fácil de comprar
+
+Mesmo com a guitarra pesando menos no bolso, muita gente sente que ficou mais difícil comprar um instrumento. Os números ajudam a entender por quê.
+
+Os preços não subiram por igual. De outubro de 2020 a novembro de 2026, a inflação oficial (IPCA) foi de 43%, mas o grupo Alimentação e bebidas subiu 54%. Quem gasta boa parte da renda com comida sentiu uma inflação maior que a média.
+
+As famílias também estão mais endividadas. Segundo o Banco Central, a parte da renda mensal que vai para pagar dívidas com bancos passou de cerca de 23% no fim de 2019 para 29% em setembro de 2026.
+
+A renda média até cresceu um pouco acima da inflação: o rendimento médio real do trabalho medido pelo IBGE subiu cerca de 9% entre o fim de 2019 e 2026. Mas, com comida mais cara e mais renda comprometida com dívidas, sobra menos para o que não é essencial. Um instrumento ou um acessório melhor costuma ser o primeiro gasto adiado.
 
 ## Comprar guitarra hoje é mais fácil?
 
