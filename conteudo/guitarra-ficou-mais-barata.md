@@ -57,6 +57,40 @@ Isso aparece no dia a dia do mercado:
 
 Com mais oferta, o preço das guitarras de entrada ficou mais disputado.
 
+## Do porto até a sua casa: para onde vai o dinheiro
+
+Os US$ 57 podem dar a impressão de que guitarra é barata de fabricar e que alguém no caminho ganha muito. Não é bem assim. Entre a fábrica e o músico existe uma cadeia longa, e cada etapa tem custos.
+
+**1. Chegada ao Brasil.** No desembaraço, a guitarra paga imposto de importação, PIS e Cofins de importação e ICMS. Também há armazenagem no porto, despachante e taxas.
+
+Numa conta simplificada para uma guitarra que chega por São Paulo, com o dólar a R$ 5,20:
+
+| Etapa | Valor aproximado |
+|---|---|
+| Guitarra com frete e seguro (US$ 60) | R$ 312 |
+| Imposto de importação (16,2%) | R$ 51 |
+| PIS e Cofins de importação | R$ 37 |
+| ICMS (18% em SP) | R$ 88 |
+| Despesas de porto, armazenagem e despachante | R$ 15 a R$ 50 |
+| **Custo da guitarra já nacionalizada** | **cerca de R$ 500 a R$ 540** |
+
+Só nessa etapa, mais de um terço do custo já é imposto. A conta é uma estimativa: o ICMS muda de estado para estado, e o regime tributário de cada importador também muda o resultado.
+
+**2. Importador e distribuidor.** Depois do porto, a mercadoria vai para um armazém e de lá para as lojas do país inteiro. Nessa etapa entram:
+- frete;
+- estoque parado esperando venda;
+- garantia e assistência técnica;
+- marketing da marca, catálogo e equipe comercial;
+- os impostos da revenda.
+
+**3. Loja.** Na venda pela internet, a loja paga:
+- a comissão do marketplace: nas guitarras de entrada que vendemos no Mercado Livre entre setembro e dezembro de 2026, ela ficou perto de 11% do preço;
+- parte do frete: cerca de 4,5% do preço nessas mesmas vendas;
+- o imposto sobre a venda;
+- embalagem, atendimento e, no nosso caso, inspeção e regulagem de cada guitarra antes do envio.
+
+Na nossa experiência, a soma de impostos, frete e custos de operação é que forma a maior parte do preço. Cada empresa da cadeia fica com uma parte pequena. Quando o preço final parece alto perto do valor de fábrica, quase sempre é isso que explica a diferença.
+
 ## O imposto de importação caiu
 
 Em abril de 2021, o governo reduziu o imposto de importação dos violões e outros instrumentos acústicos de corda de 18% para 5%. Pouco depois, um corte geral de 10% nas tarifas levou o imposto das guitarras e baixos elétricos de 18% para 16,2%.
