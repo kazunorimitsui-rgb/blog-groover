@@ -56,6 +56,10 @@ Microfone sem fio é equipamento de radiofrequência e precisa de homologação 
 - **Bateria recarregável:** mais prática e econômica no dia a dia. É só lembrar de carregar antes do evento.
 - **Pilha AA:** se acabar no meio da apresentação, troca e segue. Bom para quem usa muito em evento.
 
+Neste vídeo curto, comparamos o DC-2000, com bateria recarregável, e o DC-3000, com pilhas AA.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/SOcDeiCrsTk" title="Microfone sem fio: bateria ou pilha? Qual comprar #shorts" loading="lazy" allowfullscreen></iframe></div>
+
 ## Exemplos na Groover
 
 - [Dylan DC-2000](https://www.groover.com.br/p9216265): kit com dois microfones sem fio de 2,4 GHz, bateria recarregável, supercardioide, receptor com plugue P10 e case. Segundo a Dylan, alcance de até 30 metros em condições ideais. No nosso teste, funcionou a cerca de 10 metros com uma parede no caminho.
