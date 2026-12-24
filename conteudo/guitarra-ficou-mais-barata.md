@@ -11,7 +11,7 @@ faq:
 - p: A Fender ficou mais barata no Brasil?
   r: Em reais corrigidos pela inflação, sim. A Fender Player Stratocaster custava cerca de R$ 7.550 à vista em setembro de 2020 e a Player II custa cerca de R$ 7.830 em 2026. Com 43% de inflação no meio, ficou uns 28% mais barata na prática. Em dólar, ficou estável, perto de US$ 1.400.
 - p: Por que entram tantas guitarras chinesas?
-  r: Porque elas são baratas de produzir e importar. Em 2026, o valor médio declarado de uma guitarra importada da China foi de cerca de US$ 57, praticamente o mesmo desde 2017. O que cresceu foi a quantidade e o número de marcas.
+  r: Porque elas são baratas de produzir e importar. Em 2026, o valor médio declarado de uma guitarra importada da China foi de cerca de US$ 57 no porto de origem, sem frete e sem impostos, praticamente o mesmo desde 2017. O que cresceu foi a quantidade e o número de marcas.
 - p: Guitarra barata de hoje é melhor que a dos anos 80?
   r: Na nossa experiência, sim. Hoje há muito mais opção de marca e de modelo, e a qualidade das guitarras de entrada é melhor do que a das guitarras baratas daquela época, quando havia poucas marcas nacionais e pouca opção de entrada.
 - p: Vale esperar o preço cair mais?
@@ -48,7 +48,7 @@ Os dados oficiais de importação do governo mostram o tamanho da mudança. Em 2
 
 <figure><img src="/assets/img/guitarras-importadas-unidades.svg" alt="Gráfico de barras com as guitarras e contrabaixos elétricos importados pelo Brasil de 2017 a 2026: 45 mil em 2020 e 213 mil de janeiro a novembro de 2026" loading="lazy"><figcaption>Guitarras e contrabaixos elétricos importados pelo Brasil. Fonte: Comex Stat/MDIC, NCM 9207.90.10.</figcaption></figure>
 
-Cerca de 9 em cada 10 vêm da China. E o valor médio declarado de cada uma ficou parado: por volta de US$ 57 em 2026, praticamente o mesmo de 2017. Ou seja, importar uma guitarra não ficou mais barato. O que mudou foi a quantidade de guitarras e de marcas disputando o mesmo cliente.
+Cerca de 9 em cada 10 vêm da China. E o valor médio declarado de cada uma, no porto de origem, ficou parado: por volta de US$ 57 em 2026, praticamente o mesmo de 2017. Esse valor não inclui frete, seguro nem impostos; com frete e seguro até o Brasil, fica em torno de US$ 60. Os impostos de importação e o ICMS vêm por cima disso. Ou seja, importar uma guitarra não ficou mais barato. O que mudou foi a quantidade de guitarras e de marcas disputando o mesmo cliente.
 
 Isso aparece no dia a dia do mercado:
 - importações independentes e marcas novas;
